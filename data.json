@@ -1,52 +1,6 @@
 {
- "updated_at": "2026-11-29T11:05:04+00:00",
+ "updated_at": "2026-11-29T13:05:12+00:00",
  "stories": {
-  "50574968": {
-   "id": 50574968,
-   "title": "Levent Alpöge claims proof of the Generalized Riemann Hypothesis [pdf]",
-   "url": "https://alpo.ge/remark.pdf",
-   "domain": "alpo.ge",
-   "hn_url": "https://news.ycombinator.com/item?id=50574968",
-   "is_hn_post": false,
-   "by": "iamronaldo",
-   "posted_at": "2026-11-20T14:16:21+00:00",
-   "first_seen": "2026-11-20T15:04:56+00:00",
-   "removed": false,
-   "title_zh": "Levent Alpöge 聲稱證明了廣義黎曼猜想",
-   "summary_zh": "數學家 Levent Alpöge 發布文件，聲稱已證明廣義黎曼猜想（Generalized Riemann Hypothesis, GRH）。（無法取得原文內容，僅依標題判斷）",
-   "summary_en": "Mathematician Levent Alpöge published a paper claiming to have proved the Generalized Riemann Hypothesis (GRH). (Unable to retrieve original content, statement based on title only)",
-   "translated_at": "2026-11-20T19:06:13+00:00",
-   "model": "gemini-3.6-flash",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": true,
-   "content_retries": 1,
-   "comments": [
-    {
-     "by": "Jaxan",
-     "url": "https://news.ycombinator.com/item?id=50579715",
-     "summary_zh": "網路流傳著一份完全由人工完成的證明。"
-    },
-    {
-     "by": "z7",
-     "url": "https://news.ycombinator.com/item?id=50577066",
-     "summary_zh": "泰倫斯·陶（Terence Tao）一個月前曾指出，AI 公司顯然花費大量時間研究黎曼猜想卻毫無進展，這意味著需要超越現有 AI 的技術，或許要等到 2050 年左右結合人類與 AI 才能取得突破。"
-    },
-    {
-     "by": "djoldman",
-     "url": "https://news.ycombinator.com/item?id=50576609",
-     "summary_zh": "這份證明的規模非常龐大，檔案大小達 1.3GB 且包含約 1,500 萬行的 Lean 程式碼。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-20T21:05:02+00:00",
-   "comment_tries": 1,
-   "score": 2887,
-   "comments_count": 2065,
-   "last_seen": "2026-11-22T13:04:50+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
   "50579568": {
    "id": 50579568,
    "title": "Hurried Announcement: Alessandro Masullo GRH",
@@ -90,52 +44,6 @@
    "score": 2443,
    "comments_count": 1195,
    "last_seen": "2026-11-22T15:05:04+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50587208": {
-   "id": 50587208,
-   "title": "GnuPG Security Advisory for GPGME",
-   "url": "https://lists.gnupg.org/pipermail/gnupg-announce/2026q4/000517.html",
-   "domain": "lists.gnupg.org",
-   "hn_url": "https://news.ycombinator.com/item?id=50587208",
-   "is_hn_post": false,
-   "by": "gdgghhhhh",
-   "posted_at": "2026-11-21T08:32:58+00:00",
-   "first_seen": "2026-11-21T11:04:56+00:00",
-   "removed": false,
-   "title_zh": "GnuPG 發布 GPGME 的安全性公告",
-   "summary_zh": "GnuPG 團隊針對 GPGME 釋出 2.3.1 版本，修復了一個存在於所有舊版本的嚴重安全性漏洞。攻擊者可利用精心構造的 OpenPGP 金匙觸發雙重釋放，進而竊取資料或執行遠端程式碼，官方強烈建議使用者立即更新。",
-   "summary_en": "The GnuPG team has released GPGME version 2.3.1 to fix a critical security vulnerability present in all prior versions. Attackers could exploit a crafted OpenPGP key to trigger a double free, potentially allowing data exfiltration or remote code execution, and users are strongly advised to update immediately.",
-   "translated_at": "2026-11-22T07:05:04+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "uptrails",
-     "url": "https://news.ycombinator.com/item?id=50588137",
-     "summary_zh": "這項問題據報導在五年前就已被 Red Hat 根據傳統工具的輸出結果修復，但上游專案卻漏掉了。"
-    },
-    {
-     "by": "miduil",
-     "url": "https://news.ycombinator.com/item?id=50587856",
-     "summary_zh": "這個漏洞由 Johan Carlsson 發現，由於 Ruby2Shell 漏洞影響而提前公開。這對支援簽署提交（signed commit）的 GitLab 來說至關重要，該路徑上的程式碼執行風險相當高。"
-    },
-    {
-     "by": "mik1998",
-     "url": "https://news.ycombinator.com/item?id=50588549",
-     "summary_zh": "這實際上是一個雙重釋放（double free）記憶體錯誤，並非遠端程式碼執行（RCE）鏈，質疑這些漏洞報告是否被刻意誇大。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-21T17:05:03+00:00",
-   "comment_tries": 1,
-   "score": 265,
-   "comments_count": 116,
-   "last_seen": "2026-11-22T13:04:50+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -366,52 +274,6 @@
    "score": 594,
    "comments_count": 138,
    "last_seen": "2026-11-22T21:04:55+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50591260": {
-   "id": 50591260,
-   "title": "PostgreSQL Extensions in Go",
-   "url": "https://jespino.github.io/gopgext/",
-   "domain": "jespino.github.io",
-   "hn_url": "https://news.ycombinator.com/item?id=50591260",
-   "is_hn_post": false,
-   "by": "valyala",
-   "posted_at": "2026-11-21T17:08:04+00:00",
-   "first_seen": "2026-11-21T19:05:01+00:00",
-   "removed": false,
-   "title_zh": "使用 Go 語言編寫 PostgreSQL 擴充功能",
-   "summary_zh": "介紹一套名為 gopgext 的工具，能讓開發者直接用標準 Go 語言與 TinyGo 編寫 PostgreSQL 擴充功能。它會自動處理 C 語言黏合程式碼、安裝指令碼與控制檔案，並支援各種資料型態與查詢操作。",
-   "summary_en": "Introducing a tool named gopgext that allows developers to write PostgreSQL extensions directly using standard Go and TinyGo. It automatically handles C glue code, installation scripts, and control files while supporting various data types and query operations.",
-   "translated_at": "2026-11-21T19:05:08+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "3eb7988a1663",
-     "url": "https://news.ycombinator.com/item?id=50592016",
-     "summary_zh": "Go 社群成功讓人們體認到吉祥物的重要性，Gopher 非常討喜，但 Rust 的螃蟹 Ferris 雖然出現很久，卻鮮少看到有大量採用吉祥物宣傳的專案。"
-    },
-    {
-     "by": "QGQBGdeZREunxLe",
-     "url": "https://news.ycombinator.com/item?id=50592937",
-     "summary_zh": "同作者寫的另一個專案：https://jespino.github.io/gokm/（使用 Go 語言編寫 Linux 核心模組）"
-    },
-    {
-     "by": "Wicher",
-     "url": "https://news.ycombinator.com/item?id=50592811",
-     "summary_zh": "也可以參考這個類似專案：https://gitlab.com/microo8/plgo"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-22T01:05:04+00:00",
-   "comment_tries": 1,
-   "score": 169,
-   "comments_count": 35,
-   "last_seen": "2026-11-22T13:04:50+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -1040,36 +902,6 @@
    "score": 58,
    "comments_count": 56,
    "last_seen": "2026-11-22T15:05:04+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50554572": {
-   "id": 50554572,
-   "title": "Reversing the Next-Page Prefetcher in Skylake-X",
-   "url": "https://devsh0.github.io/microarchitecture,/intel,/computer-architecture/2026/11/17/reversing-the-next-page-prefetcher-in-skylake-x.html",
-   "domain": "devsh0.github.io",
-   "hn_url": "https://news.ycombinator.com/item?id=50554572",
-   "is_hn_post": false,
-   "by": "todsacerdoti",
-   "posted_at": "2026-11-19T00:50:05+00:00",
-   "first_seen": "2026-11-22T09:04:53+00:00",
-   "removed": false,
-   "title_zh": "逆向工程解析 Skylake-X 的下一頁預先抓取器",
-   "summary_zh": "作者對 Intel Skylake-X 微架構中的下一頁預先抓取器（Next-Page Prefetcher, NPP）進行了逆向工程（reverse engineering）。文中詳細介紹了硬體預抓取器的運作機制，特別是 NPP 如何超越頁面邊界，將未來的頁表條目（page table entry）預先載入至轉譯後備緩衝區（TLB）中。",
-   "summary_en": "The author reverse-engineered the Next-Page Prefetcher (NPP) in Intel's Skylake-X microarchitecture. The article detailedly explains the mechanisms of hardware prefetchers, specifically how NPP operates across page boundaries to preload future page table entries into the Translation Lookaside Buffer (TLB).",
-   "translated_at": "2026-11-22T09:05:34+00:00",
-   "model": "gemini-3.6-flash",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [],
-   "comments_done": true,
-   "comments_at": "2026-11-22T15:05:55+00:00",
-   "comment_tries": 0,
-   "score": 31,
-   "comments_count": 0,
-   "last_seen": "2026-11-22T13:04:50+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -14115,11 +13947,11 @@
    "comments_done": true,
    "comments_at": "2026-11-26T23:05:07+00:00",
    "comment_tries": 1,
-   "score": 47,
-   "comments_count": 23,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 56,
+   "comments_count": 25,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 23
+   "rank": 20
   },
   "50656036": {
    "id": 50656036,
@@ -16256,7 +16088,7 @@
    "comments_done": true,
    "comments_at": "2026-11-27T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 233,
+   "score": 234,
    "comments_count": 74,
    "last_seen": "2026-11-28T13:04:56+00:00",
    "on_front_page": false,
@@ -16394,7 +16226,7 @@
    "comments_done": true,
    "comments_at": "2026-11-27T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 203,
+   "score": 204,
    "comments_count": 229,
    "last_seen": "2026-11-27T21:04:55+00:00",
    "on_front_page": false,
@@ -16574,7 +16406,7 @@
    "comments_at": "2026-11-27T23:05:05+00:00",
    "comment_tries": 1,
    "score": 616,
-   "comments_count": 368,
+   "comments_count": 371,
    "last_seen": "2026-11-28T19:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -16701,7 +16533,7 @@
    "comments_done": true,
    "comments_at": "2026-11-27T23:05:05+00:00",
    "comment_tries": 1,
-   "score": 133,
+   "score": 134,
    "comments_count": 18,
    "last_seen": "2026-11-28T01:05:03+00:00",
    "on_front_page": false,
@@ -17070,7 +16902,7 @@
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
    "score": 540,
-   "comments_count": 340,
+   "comments_count": 341,
    "last_seen": "2026-11-28T21:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -17115,7 +16947,7 @@
    "comments_done": true,
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
-   "score": 248,
+   "score": 249,
    "comments_count": 84,
    "last_seen": "2026-11-28T17:04:51+00:00",
    "on_front_page": false,
@@ -17161,8 +16993,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
-   "score": 675,
-   "comments_count": 509,
+   "score": 676,
+   "comments_count": 512,
    "last_seen": "2026-11-28T15:05:03+00:00",
    "on_front_page": false,
    "rank": null
@@ -17253,7 +17085,7 @@
    "comments_done": true,
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
-   "score": 171,
+   "score": 172,
    "comments_count": 48,
    "last_seen": "2026-11-28T11:05:01+00:00",
    "on_front_page": false,
@@ -17299,7 +17131,7 @@
    "comments_done": true,
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
-   "score": 161,
+   "score": 162,
    "comments_count": 17,
    "last_seen": "2026-11-28T13:04:56+00:00",
    "on_front_page": false,
@@ -17345,8 +17177,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
-   "score": 458,
-   "comments_count": 351,
+   "score": 459,
+   "comments_count": 353,
    "last_seen": "2026-11-28T13:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -17478,8 +17310,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T03:05:01+00:00",
    "comment_tries": 1,
-   "score": 116,
-   "comments_count": 101,
+   "score": 118,
+   "comments_count": 102,
    "last_seen": "2026-11-28T11:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -17928,8 +17760,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T09:04:58+00:00",
    "comment_tries": 1,
-   "score": 614,
-   "comments_count": 214,
+   "score": 615,
+   "comments_count": 216,
    "last_seen": "2026-11-28T23:04:52+00:00",
    "on_front_page": false,
    "rank": null
@@ -18297,7 +18129,7 @@
    "comments_at": "2026-11-28T09:04:58+00:00",
    "comment_tries": 1,
    "score": 134,
-   "comments_count": 119,
+   "comments_count": 121,
    "last_seen": "2026-11-28T09:04:52+00:00",
    "on_front_page": false,
    "rank": null
@@ -18481,7 +18313,7 @@
    "comments_at": "2026-11-28T09:04:58+00:00",
    "comment_tries": 1,
    "score": 224,
-   "comments_count": 181,
+   "comments_count": 184,
    "last_seen": "2026-11-28T05:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -18526,8 +18358,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T11:05:06+00:00",
    "comment_tries": 1,
-   "score": 593,
-   "comments_count": 163,
+   "score": 595,
+   "comments_count": 164,
    "last_seen": "2026-11-28T23:04:52+00:00",
    "on_front_page": false,
    "rank": null
@@ -18573,7 +18405,7 @@
    "comments_at": "2026-11-28T11:05:06+00:00",
    "comment_tries": 1,
    "score": 111,
-   "comments_count": 88,
+   "comments_count": 89,
    "last_seen": "2026-11-28T17:04:51+00:00",
    "on_front_page": false,
    "rank": null
@@ -18711,7 +18543,7 @@
    "comments_at": "2026-11-28T13:05:02+00:00",
    "comment_tries": 1,
    "score": 183,
-   "comments_count": 69,
+   "comments_count": 70,
    "last_seen": "2026-11-28T19:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -18756,8 +18588,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T15:05:10+00:00",
    "comment_tries": 1,
-   "score": 587,
-   "comments_count": 388,
+   "score": 593,
+   "comments_count": 391,
    "last_seen": "2026-11-28T23:04:52+00:00",
    "on_front_page": false,
    "rank": null
@@ -18885,7 +18717,7 @@
    "comments_at": "2026-11-28T15:05:10+00:00",
    "comment_tries": 1,
    "score": 15,
-   "comments_count": 5,
+   "comments_count": 6,
    "last_seen": "2026-11-28T09:04:52+00:00",
    "on_front_page": false,
    "rank": null
@@ -19017,7 +18849,7 @@
    "comments_done": true,
    "comments_at": "2026-11-28T19:05:05+00:00",
    "comment_tries": 1,
-   "score": 33,
+   "score": 34,
    "comments_count": 21,
    "last_seen": "2026-11-28T13:04:56+00:00",
    "on_front_page": false,
@@ -19063,8 +18895,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T19:05:05+00:00",
    "comment_tries": 1,
-   "score": 1114,
-   "comments_count": 430,
+   "score": 1125,
+   "comments_count": 438,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -19109,8 +18941,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T19:05:05+00:00",
    "comment_tries": 1,
-   "score": 308,
-   "comments_count": 94,
+   "score": 310,
+   "comments_count": 95,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -19155,7 +18987,7 @@
    "comments_done": true,
    "comments_at": "2026-11-28T19:05:05+00:00",
    "comment_tries": 1,
-   "score": 174,
+   "score": 176,
    "comments_count": 68,
    "last_seen": "2026-11-28T23:04:52+00:00",
    "on_front_page": false,
@@ -19247,8 +19079,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T19:05:05+00:00",
    "comment_tries": 1,
-   "score": 292,
-   "comments_count": 108,
+   "score": 296,
+   "comments_count": 109,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -19369,8 +19201,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T21:05:03+00:00",
    "comment_tries": 1,
-   "score": 968,
-   "comments_count": 383,
+   "score": 969,
+   "comments_count": 386,
    "last_seen": "2026-11-29T07:04:52+00:00",
    "on_front_page": false,
    "rank": null
@@ -19415,9 +19247,9 @@
    "comments_done": true,
    "comments_at": "2026-11-28T21:05:03+00:00",
    "comment_tries": 1,
-   "score": 1346,
-   "comments_count": 500,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 1383,
+   "comments_count": 516,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
    "rank": 17
   },
@@ -19461,8 +19293,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T21:05:03+00:00",
    "comment_tries": 1,
-   "score": 177,
-   "comments_count": 70,
+   "score": 183,
+   "comments_count": 71,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -19553,8 +19385,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T21:05:03+00:00",
    "comment_tries": 1,
-   "score": 130,
-   "comments_count": 90,
+   "score": 132,
+   "comments_count": 92,
    "last_seen": "2026-11-29T03:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -19645,8 +19477,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T21:05:03+00:00",
    "comment_tries": 1,
-   "score": 44,
-   "comments_count": 22,
+   "score": 45,
+   "comments_count": 23,
    "last_seen": "2026-11-28T19:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -19737,8 +19569,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T23:05:01+00:00",
    "comment_tries": 1,
-   "score": 57,
-   "comments_count": 35,
+   "score": 59,
+   "comments_count": 41,
    "last_seen": "2026-11-28T21:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -19783,11 +19615,11 @@
    "comments_done": true,
    "comments_at": "2026-11-28T23:05:01+00:00",
    "comment_tries": 1,
-   "score": 856,
-   "comments_count": 348,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 905,
+   "comments_count": 355,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 14
+   "rank": 16
   },
   "50650217": {
    "id": 50650217,
@@ -19905,8 +19737,8 @@
    "comments_done": true,
    "comments_at": "2026-11-28T23:05:01+00:00",
    "comment_tries": 1,
-   "score": 172,
-   "comments_count": 122,
+   "score": 174,
+   "comments_count": 125,
    "last_seen": "2026-11-28T19:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -19951,7 +19783,7 @@
    "comments_done": true,
    "comments_at": "2026-11-29T01:05:11+00:00",
    "comment_tries": 1,
-   "score": 474,
+   "score": 475,
    "comments_count": 13,
    "last_seen": "2026-11-28T21:04:53+00:00",
    "on_front_page": false,
@@ -19997,11 +19829,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T01:05:11+00:00",
    "comment_tries": 1,
-   "score": 242,
-   "comments_count": 96,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 249,
+   "comments_count": 99,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 16
+   "rank": 18
   },
   "50680085": {
    "id": 50680085,
@@ -20043,8 +19875,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T01:05:11+00:00",
    "comment_tries": 1,
-   "score": 189,
-   "comments_count": 156,
+   "score": 191,
+   "comments_count": 159,
    "last_seen": "2026-11-28T21:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -20090,7 +19922,7 @@
    "comments_at": "2026-11-29T01:05:11+00:00",
    "comment_tries": 1,
    "score": 174,
-   "comments_count": 177,
+   "comments_count": 182,
    "last_seen": "2026-11-28T21:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -20135,8 +19967,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T01:05:11+00:00",
    "comment_tries": 1,
-   "score": 197,
-   "comments_count": 127,
+   "score": 199,
+   "comments_count": 133,
    "last_seen": "2026-11-29T09:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -20222,8 +20054,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T01:05:11+00:00",
    "comment_tries": 1,
-   "score": 70,
-   "comments_count": 25,
+   "score": 71,
+   "comments_count": 28,
    "last_seen": "2026-11-29T01:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -20406,11 +20238,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T03:04:57+00:00",
    "comment_tries": 1,
-   "score": 446,
-   "comments_count": 243,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 484,
+   "comments_count": 266,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 11
+   "rank": 13
   },
   "50681616": {
    "id": 50681616,
@@ -20452,11 +20284,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T03:04:57+00:00",
    "comment_tries": 1,
-   "score": 480,
-   "comments_count": 142,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 492,
+   "comments_count": 150,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 8
+   "rank": 12
   },
   "50637487": {
    "id": 50637487,
@@ -20498,11 +20330,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T03:04:57+00:00",
    "comment_tries": 1,
-   "score": 116,
-   "comments_count": 41,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 120,
+   "comments_count": 42,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 29
+   "rank": 28
   },
   "50647801": {
    "id": 50647801,
@@ -20585,8 +20417,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T03:04:57+00:00",
    "comment_tries": 1,
-   "score": 104,
-   "comments_count": 22,
+   "score": 108,
+   "comments_count": 23,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -20631,8 +20463,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T03:04:57+00:00",
    "comment_tries": 1,
-   "score": 78,
-   "comments_count": 62,
+   "score": 80,
+   "comments_count": 63,
    "last_seen": "2026-11-28T21:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -20677,11 +20509,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T05:05:07+00:00",
    "comment_tries": 1,
-   "score": 335,
-   "comments_count": 145,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 354,
+   "comments_count": 164,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 7
+   "rank": 10
   },
   "50658063": {
    "id": 50658063,
@@ -20723,11 +20555,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T05:05:07+00:00",
    "comment_tries": 1,
-   "score": 113,
-   "comments_count": 32,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 120,
+   "comments_count": 38,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 25
+   "rank": 27
   },
   "50682432": {
    "id": 50682432,
@@ -20769,8 +20601,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T05:05:07+00:00",
    "comment_tries": 1,
-   "score": 52,
-   "comments_count": 20,
+   "score": 54,
+   "comments_count": 21,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -20815,8 +20647,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T05:05:07+00:00",
    "comment_tries": 1,
-   "score": 42,
-   "comments_count": 26,
+   "score": 44,
+   "comments_count": 27,
    "last_seen": "2026-11-29T03:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -20861,7 +20693,7 @@
    "comments_done": true,
    "comments_at": "2026-11-29T05:05:07+00:00",
    "comment_tries": 1,
-   "score": 88,
+   "score": 91,
    "comments_count": 31,
    "last_seen": "2026-11-29T07:04:52+00:00",
    "on_front_page": false,
@@ -20948,11 +20780,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T05:05:07+00:00",
    "comment_tries": 1,
-   "score": 93,
-   "comments_count": 29,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 99,
+   "comments_count": 32,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 27
+   "rank": 30
   },
   "50682381": {
    "id": 50682381,
@@ -20994,11 +20826,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 419,
-   "comments_count": 287,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 457,
+   "comments_count": 320,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 15
+   "rank": 22
   },
   "50682897": {
    "id": 50682897,
@@ -21040,7 +20872,7 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 84,
+   "score": 85,
    "comments_count": 14,
    "last_seen": "2026-11-29T09:04:54+00:00",
    "on_front_page": false,
@@ -21086,11 +20918,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 57,
-   "comments_count": 14,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 63,
+   "comments_count": 16,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 28
+   "rank": 29
   },
   "50683565": {
    "id": 50683565,
@@ -21132,11 +20964,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 78,
-   "comments_count": 17,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 87,
+   "comments_count": 18,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 22
+   "rank": 25
   },
   "50657937": {
    "id": 50657937,
@@ -21173,7 +21005,7 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 44,
+   "score": 47,
    "comments_count": 7,
    "last_seen": "2026-11-29T03:04:53+00:00",
    "on_front_page": false,
@@ -21219,11 +21051,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 119,
-   "comments_count": 15,
+   "score": 128,
+   "comments_count": 16,
    "last_seen": "2026-11-29T11:04:54+00:00",
-   "on_front_page": true,
-   "rank": 26
+   "on_front_page": false,
+   "rank": null
   },
   "50682862": {
    "id": 50682862,
@@ -21265,8 +21097,8 @@
    "comments_done": true,
    "comments_at": "2026-11-29T07:05:14+00:00",
    "comment_tries": 1,
-   "score": 144,
-   "comments_count": 149,
+   "score": 145,
+   "comments_count": 155,
    "last_seen": "2026-11-29T01:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -21311,11 +21143,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T09:05:10+00:00",
    "comment_tries": 1,
-   "score": 315,
-   "comments_count": 80,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 348,
+   "comments_count": 91,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 2
+   "rank": 3
   },
   "50641990": {
    "id": 50641990,
@@ -21357,11 +21189,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T09:05:10+00:00",
    "comment_tries": 1,
-   "score": 137,
-   "comments_count": 11,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 161,
+   "comments_count": 16,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 6
+   "rank": 11
   },
   "50654369": {
    "id": 50654369,
@@ -21398,7 +21230,7 @@
    "comments_done": true,
    "comments_at": "2026-11-29T09:05:10+00:00",
    "comment_tries": 1,
-   "score": 21,
+   "score": 22,
    "comments_count": 2,
    "last_seen": "2026-11-29T05:04:54+00:00",
    "on_front_page": false,
@@ -21445,7 +21277,7 @@
    "comments_at": "2026-11-29T09:05:10+00:00",
    "comment_tries": 1,
    "score": 67,
-   "comments_count": 62,
+   "comments_count": 63,
    "last_seen": "2026-11-29T03:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -21490,11 +21322,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T11:05:00+00:00",
    "comment_tries": 1,
-   "score": 141,
-   "comments_count": 51,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 175,
+   "comments_count": 78,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 5
+   "rank": 8
   },
   "50636799": {
    "id": 50636799,
@@ -21536,11 +21368,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T11:05:00+00:00",
    "comment_tries": 1,
-   "score": 42,
-   "comments_count": 7,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 48,
+   "comments_count": 17,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 18
+   "rank": 24
   },
   "50683945": {
    "id": 50683945,
@@ -21582,11 +21414,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T11:05:00+00:00",
    "comment_tries": 1,
-   "score": 78,
-   "comments_count": 36,
+   "score": 91,
+   "comments_count": 46,
    "last_seen": "2026-11-29T11:04:54+00:00",
-   "on_front_page": true,
-   "rank": 30
+   "on_front_page": false,
+   "rank": null
   },
   "50651289": {
    "id": 50651289,
@@ -21628,11 +21460,11 @@
    "comments_done": true,
    "comments_at": "2026-11-29T11:05:00+00:00",
    "comment_tries": 1,
-   "score": 40,
-   "comments_count": 17,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 45,
+   "comments_count": 23,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 24
+   "rank": 26
   },
   "50685334": {
    "id": 50685334,
@@ -21654,15 +21486,31 @@
    "retranslate": false,
    "content_missing": true,
    "content_retries": 1,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 57,
-   "comments_count": 20,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "librasteve",
+     "url": "https://news.ycombinator.com/item?id=50685986",
+     "summary_zh": "在 Rust 中以 Apache Arrow 與 Polars 為核心，實作了精確且快速的算術，但也希望未來能在 Parquet 格式中支援 Posit。"
+    },
+    {
+     "by": "augment_me",
+     "url": "https://news.ycombinator.com/item?id=50685541",
+     "summary_zh": "論文聲稱 Posit 處理單元的電路更少、效能功耗比更高，但本月初的 ASIC 與 FPGA 實作已透過實驗駁斥此觀點，且非均勻相對誤差對數值形式驗證是一大惡夢。"
+    },
+    {
+     "by": "larodi",
+     "url": "https://news.ycombinator.com/item?id=50685743",
+     "summary_zh": "這讓人不自覺聯想到 RoPE 與 TurboQuant 的作法。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
+   "comment_tries": 1,
+   "score": 65,
+   "comments_count": 22,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 10
+   "rank": 14
   },
   "50685105": {
    "id": 50685105,
@@ -21684,15 +21532,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 33,
-   "comments_count": 10,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "c0deR3D",
+     "url": "https://news.ycombinator.com/item?id=50687474",
+     "summary_zh": "詢問德州儀器（Texas Instruments）PocketBeagle 2 是否有類似的等效方案。"
+    },
+    {
+     "by": "rolymath",
+     "url": "https://news.ycombinator.com/item?id=50685412",
+     "summary_zh": "有人能解釋這項技術帶來的影響嗎？"
+    },
+    {
+     "by": "clivedup",
+     "url": "https://news.ycombinator.com/item?id=50685632",
+     "summary_zh": "直言不諱地認為，唯一值得展示的成果應該是將這種模擬器納入官方的 QEMU 上游（upstream），那樣會非常厲害！"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
+   "comment_tries": 1,
+   "score": 44,
+   "comments_count": 17,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 20
+   "rank": 19
   },
   "50656350": {
    "id": 50656350,
@@ -21714,12 +21578,28 @@
    "retranslate": false,
    "content_missing": true,
    "content_retries": 1,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 82,
-   "comments_count": 83,
+   "comments": [
+    {
+     "by": "hobo123",
+     "url": "https://news.ycombinator.com/item?id=50686387",
+     "summary_zh": "讓電器長壽對環境有利，且能真正發揮電子產品的價值，家中的老舊冰箱、洗衣機與音響設備至今依然運作良好。"
+    },
+    {
+     "by": "rippeltippel",
+     "url": "https://news.ycombinator.com/item?id=50686002",
+     "summary_zh": "身為人工智慧（AI）工程師，抱持務實態度認為只要規格符合需求就不需要更換，將不到 10 年的設備視為過時是人為製造的過時假象。"
+    },
+    {
+     "by": "internet_points",
+     "url": "https://news.ycombinator.com/item?id=50686491",
+     "summary_zh": "筆電使用了超過 10 年，手機則用了 5 年，只要運作順暢且設定符合喜好就不想更換，一直更換製程繁複的物品也是一種浪費。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
+   "comment_tries": 1,
+   "score": 91,
+   "comments_count": 95,
    "last_seen": "2026-11-29T09:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -21744,15 +21624,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 40,
-   "comments_count": 7,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "devbytes",
+     "url": "https://news.ycombinator.com/item?id=50646799",
+     "summary_zh": "因為家裡有一套舊的聖誕手搖鈴與教學影片，所以製作這個不需後端、僅包含單一 HTML 檔案的網頁應用程式，支援上傳 MIDI 檔案並聚焦於最常用的 C4 到 C5 音符。"
+    },
+    {
+     "by": "ncr100",
+     "url": "https://news.ycombinator.com/item?id=50685720",
+     "summary_zh": "提供了一個以人工智慧生成的 Vuvuzela 樂器版《吉他英雄》Claude Artifact 連結供人參考。"
+    },
+    {
+     "by": "boonzeet",
+     "url": "https://news.ycombinator.com/item?id=50685987",
+     "summary_zh": "詢問這究竟是一款遊戲，還只是一般的鋼琴（或手搖鈴）滾動條介面。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
+   "comment_tries": 1,
+   "score": 49,
+   "comments_count": 8,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 13
+   "rank": 21
   },
   "50684792": {
    "id": 50684792,
@@ -21774,15 +21670,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 55,
-   "comments_count": 8,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "JoshTriplett",
+     "url": "https://news.ycombinator.com/item?id=50685381",
+     "summary_zh": "建議將程式設計師對姓名、時間、時區等常有錯誤迷思的系列文章以及相關資源加入列表中。"
+    },
+    {
+     "by": "contingencies",
+     "url": "https://news.ycombinator.com/item?id=50685321",
+     "summary_zh": "建議可以透過 GitHub 專案或 Homebrew 指令安裝來獲取這些精闢的觀點與名言。"
+    },
+    {
+     "by": "0xbadcafebee",
+     "url": "https://news.ycombinator.com/item?id=50686057",
+     "summary_zh": "開玩笑地詢問裡面是否有關於「閱讀這些法則的人終將注定重複犯錯」的法則。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
+   "comment_tries": 1,
+   "score": 68,
+   "comments_count": 9,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 21
+   "rank": 23
   },
   "50685172": {
    "id": 50685172,
@@ -21804,11 +21716,22 @@
    "retranslate": false,
    "content_missing": true,
    "content_retries": 1,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 45,
+   "comments": [
+    {
+     "by": "sixtyj",
+     "url": "https://news.ycombinator.com/item?id=50686569",
+     "summary_zh": "歷史上有許多優秀的刊物因為缺乏資金而消失，團隊必須找到懂募資的人才來維持營運。"
+    },
+    {
+     "by": "4ndrewl",
+     "url": "https://news.ycombinator.com/item?id=50686051",
+     "summary_zh": "這只需要 50 萬美元，但世界上卻有人把數百萬美元浪費在像「給狗用的 ChatGPT」這種產品上。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
+   "comment_tries": 1,
+   "score": 48,
    "comments_count": 3,
    "last_seen": "2026-11-29T09:04:54+00:00",
    "on_front_page": false,
@@ -21834,9 +21757,9 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
+   "comments": [],
+   "comments_done": true,
+   "comments_at": "2026-11-29T13:05:08+00:00",
    "comment_tries": 0,
    "score": 6,
    "comments_count": 0,
@@ -21868,11 +21791,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 83,
-   "comments_count": 25,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 130,
+   "comments_count": 41,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 1
+   "rank": 2
   },
   "50629853": {
    "id": 50629853,
@@ -21898,11 +21821,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 56,
-   "comments_count": 31,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 85,
+   "comments_count": 54,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 4
+   "rank": 7
   },
   "50686093": {
    "id": 50686093,
@@ -21923,16 +21846,16 @@
    "translate_tries": 1,
    "retranslate": false,
    "content_missing": true,
-   "content_retries": 0,
+   "content_retries": 1,
    "comments": null,
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 73,
-   "comments_count": 29,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 217,
+   "comments_count": 138,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 3
+   "rank": 4
   },
   "50686078": {
    "id": 50686078,
@@ -21958,11 +21881,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 11,
-   "comments_count": 3,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 57,
+   "comments_count": 13,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 9
+   "rank": 5
   },
   "50652028": {
    "id": 50652028,
@@ -21983,16 +21906,16 @@
    "translate_tries": 1,
    "retranslate": false,
    "content_missing": true,
-   "content_retries": 0,
+   "content_retries": 1,
    "comments": null,
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 4,
-   "comments_count": 0,
-   "last_seen": "2026-11-29T11:04:54+00:00",
+   "score": 32,
+   "comments_count": 5,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 12
+   "rank": 6
   },
   "50645860": {
    "id": 50645860,
@@ -22018,11 +21941,101 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 10,
-   "comments_count": 2,
+   "score": 14,
+   "comments_count": 5,
    "last_seen": "2026-11-29T11:04:54+00:00",
+   "on_front_page": false,
+   "rank": null
+  },
+  "50686688": {
+   "id": 50686688,
+   "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+   "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+   "domain": "github.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50686688",
+   "is_hn_post": false,
+   "by": "bloopernova",
+   "posted_at": "2026-11-29T10:46:31+00:00",
+   "first_seen": "2026-11-29T13:05:02+00:00",
+   "removed": false,
+   "title_zh": "Google Antigravity ACP 使用自訂代理程式時，每個 Token 會消耗 4 倍配額",
+   "summary_zh": "在使用 Antigravity CLI 的 ACP 功能時，若指定自訂代理程式（custom-agent），每個 Token 所消耗的 Gemini 服務配額會暴增至原本的 4 倍。這個異常現象在相同模型與提示詞下重現，且發行紀事中並未說明這項改變。開發團隊與使用者正在關注此問題以尋求修復。",
+   "summary_en": "When using the ACP feature in Antigravity CLI, specifying a custom agent causes the Gemini service quota consumed per token to surge to fourfold. This anomaly is reproducible under the exact same model and prompt, and the release notes do not mention this change. The development team and users are monitoring this issue for a fix.",
+   "translated_at": "2026-11-29T13:05:08+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 139,
+   "comments_count": 47,
+   "last_seen": "2026-11-29T13:05:02+00:00",
    "on_front_page": true,
-   "rank": 19
+   "rank": 1
+  },
+  "50686603": {
+   "id": 50686603,
+   "title": "Domes",
+   "url": "https://www.shelterpub.com/domes",
+   "domain": "shelterpub.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50686603",
+   "is_hn_post": false,
+   "by": "tosh",
+   "posted_at": "2026-11-29T10:27:46+00:00",
+   "first_seen": "2026-11-29T13:05:02+00:00",
+   "removed": false,
+   "title_zh": "圓頂建築",
+   "summary_zh": "作者回顧自己在 1960 到 1970 年代參與建造 geodesic dome（測地圓頂）的歷史與心路歷程。透過多年實作與出版《Domebook》的經驗，他最終發現圓頂建築在實際居住上存在許多缺點，因此轉而推廣傳統的直線形建築。這篇文章記錄了反文化運動時期的一段建築實驗史。",
+   "summary_en": "The author reflects on his history and journey of building geodesic domes during the 1960s and 1970s. Through years of hands-on work and publishing Domebook, he ultimately discovered that dome structures have numerous practical drawbacks for living, leading him to promote traditional rectilinear architecture instead. This article chronicles a chapter of architectural experimentation during the counterculture era.",
+   "translated_at": "2026-11-29T13:05:08+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 13,
+   "comments_count": 3,
+   "last_seen": "2026-11-29T13:05:02+00:00",
+   "on_front_page": true,
+   "rank": 9
+  },
+  "50655792": {
+   "id": 50655792,
+   "title": "How the Graphs Get Made",
+   "url": "https://www.graphsaboutreligion.com/p/how-the-graphs-get-made",
+   "domain": "graphsaboutreligion.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50655792",
+   "is_hn_post": false,
+   "by": "zdw",
+   "posted_at": "2026-11-26T14:37:52+00:00",
+   "first_seen": "2026-11-29T13:05:02+00:00",
+   "removed": false,
+   "title_zh": "圖表是如何製作出來的",
+   "summary_zh": "作者揭開其宗教數據電子報背後的創作與資料分析流程。文章分享了靈感來源、透過人工智慧工具建立的發布排程系統，以及如何使用開源軟體 R 進行資料處理與繪圖。這讓讀者得以一窺創作者在幕後處理數據與規劃內容的實際運作方式。",
+   "summary_en": "The author pulls back the curtain on the creation and data analysis workflow behind his religion-focused newsletter. The article shares the sources of inspiration, the publishing schedule system built using artificial intelligence tools, and how open-source software R is used for data processing and visualization. This offers readers a behind-the-scenes look at how a creator handles data and plans content operationally.",
+   "translated_at": "2026-11-29T13:05:08+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 6,
+   "comments_count": 0,
+   "last_seen": "2026-11-29T13:05:02+00:00",
+   "on_front_page": true,
+   "rank": 15
   }
  },
  "translate_fail_streak": 0
