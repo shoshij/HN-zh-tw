@@ -1,52 +1,6 @@
 {
- "updated_at": "2026-12-04T11:05:00+00:00",
+ "updated_at": "2026-12-04T13:05:06+00:00",
  "stories": {
-  "50644817": {
-   "id": 50644817,
-   "title": "1Password Security Incident",
-   "url": "https://1password.com/blog/update-on-nov-2026-security-incident",
-   "domain": "1password.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50644817",
-   "is_hn_post": false,
-   "by": "lxhrstn",
-   "posted_at": "2026-11-25T17:18:26+00:00",
-   "first_seen": "2026-11-25T19:04:57+00:00",
-   "removed": false,
-   "title_zh": "1Password 資安事件說明",
-   "summary_zh": "密碼管理器 1Password 發布資安事件報告，指出攻擊者入侵員工的 GitHub 帳號並存取後端系統，導致部分使用者的姓名、電子郵件及帳號元資料洩漏。官方強調使用者的密碼庫與金鑰完全未受影響，目前已更換所有可能暴露的內部憑證，並將邀請與恢復帳號的驗證碼長度擴增至 10 位數。",
-   "summary_en": "Password manager 1Password released a security incident report stating that an attacker breached an employee's GitHub account and accessed backend systems, leading to the leak of names, email addresses, and account metadata for a subset of users. The company emphasized that customer vaults and secret keys were completely unaffected, all potentially exposed internal credentials have been rotated, and invitation and recovery tokens have been lengthened to 10 characters.",
-   "translated_at": "2026-11-25T19:05:50+00:00",
-   "model": "gemini-3.6-flash",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "tptacek",
-     "url": "https://news.ycombinator.com/item?id=50644982",
-     "summary_zh": "員工筆記型電腦遭入侵進而將惡意程式碼推送至 GitHub，是軟體即服務（SaaS）公司最主要的資安威脅。雖然 1Password 因為客戶保有解密金鑰而避開最糟的情況，但現代軟體即服務（SaaS）的安全防護必須接受極高的程式碼審查頻率，並專注於追溯程式碼的來源。"
-    },
-    {
-     "by": "ChrisHardie",
-     "url": "https://news.ycombinator.com/item?id=50644952",
-     "summary_zh": "身為長期使用者，對於這類事件感到擔憂，因此一直維持使用僅限本機的資料庫。惡意行為者將程式碼推送至生產環境，存在著攔截使用者解密後資料的風險，希望 1Password 能重新支援僅限本機的資料庫。"
-    },
-    {
-     "by": "ctidd",
-     "url": "https://news.ycombinator.com/item?id=50645961",
-     "summary_zh": "惡意程式碼能夠推送至後端服務是一個重大警訊，但官方說明中並未充分解決這個問題。公告中並未提及是否停用推送到主分支（main），或是分支保護規則失效的原因。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-26T01:05:02+00:00",
-   "comment_tries": 1,
-   "score": 1695,
-   "comments_count": 723,
-   "last_seen": "2026-11-27T13:04:51+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
   "50652184": {
    "id": 50652184,
    "title": "Moat: OpenRouter replacement",
@@ -228,52 +182,6 @@
    "score": 265,
    "comments_count": 120,
    "last_seen": "2026-11-27T15:04:56+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50636931": {
-   "id": 50636931,
-   "title": "Curiosity Is No Solo Act",
-   "url": "https://thereader.mitpress.mit.edu/curiosity-is-no-solo-act/",
-   "domain": "thereader.mitpress.mit.edu",
-   "hn_url": "https://news.ycombinator.com/item?id=50636931",
-   "is_hn_post": false,
-   "by": "Petiver",
-   "posted_at": "2026-11-25T00:37:07+00:00",
-   "first_seen": "2026-11-26T15:04:53+00:00",
-   "removed": false,
-   "title_zh": "好奇心絕非孤立的行為",
-   "summary_zh": "探討好奇心如何透過人際互動與社群共同激發，而非僅僅是個人的內在驅動力。（無法取得原文內容，僅依標題判斷）",
-   "summary_en": "Exploring how curiosity is stimulated through interpersonal interactions and communities rather than merely being an individual internal drive. (Content unavailable, judged by title only)",
-   "translated_at": "2026-11-26T15:05:10+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": true,
-   "content_retries": 1,
-   "comments": [
-    {
-     "by": "mentalgear",
-     "url": "https://news.ycombinator.com/item?id=50656104",
-     "summary_zh": "期待未來的學術超圖（hypergraph）能將所有知識交織並呈現脈絡，同時透明地記錄貢獻者，實現真正利他的協作世界知識圖譜。"
-    },
-    {
-     "by": "srik",
-     "url": "https://news.ycombinator.com/item?id=50658027",
-     "summary_zh": "文章探討好奇心的成因時，似乎忽略了有些行為純粹只是「因為好玩」或單純出於遊戲心態，並不需要實際的具體理由。"
-    },
-    {
-     "by": "skybrian",
-     "url": "https://news.ycombinator.com/item?id=50656412",
-     "summary_zh": "這篇文章沒有提供太多實質收穫，希望能有更好的解釋。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-26T21:05:03+00:00",
-   "comment_tries": 1,
-   "score": 180,
-   "comments_count": 47,
-   "last_seen": "2026-11-27T13:04:51+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -504,144 +412,6 @@
    "score": 168,
    "comments_count": 40,
    "last_seen": "2026-11-27T17:04:52+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50657936": {
-   "id": 50657936,
-   "title": "George Whitesides, 1939-2026",
-   "url": "https://www.science.org/content/blog-post/george-whitesides-1939-2026",
-   "domain": "science.org",
-   "hn_url": "https://news.ycombinator.com/item?id=50657936",
-   "is_hn_post": false,
-   "by": "dverlaeckt80",
-   "posted_at": "2026-11-26T18:13:07+00:00",
-   "first_seen": "2026-11-26T21:04:54+00:00",
-   "removed": false,
-   "title_zh": "紀念化學家喬治・懷特賽茲（1939-2026）",
-   "summary_zh": "這是一篇悼念傑出化學家喬治・懷特賽茲生平與科學貢獻的紀念文章。（無法取得原文內容，僅依標題判斷）",
-   "summary_en": "This is a tribute article commemorating the life and scientific contributions of distinguished chemist George Whitesides. (Content could not be retrieved, judged based on title only)",
-   "translated_at": "2026-11-26T21:05:00+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": true,
-   "content_retries": 1,
-   "comments": [
-    {
-     "by": "tomwphillips",
-     "url": "https://news.ycombinator.com/item?id=50659925",
-     "summary_zh": "他曾演講談論用於快速醫療診斷的紙基微流體裝置，並坦言其「便宜」的裝置對於開發中國家而言仍不夠便宜，這種學術嚴謹與誠實令人敬佩。"
-    },
-    {
-     "by": "wuschel",
-     "url": "https://news.ycombinator.com/item?id=50658739",
-     "summary_zh": "如果你曾從事化學或材料科學研究，一定讀過他寫的論文，他是拓展學術邊界的大師之一。"
-    },
-    {
-     "by": "j7ake",
-     "url": "https://news.ycombinator.com/item?id=50660955",
-     "summary_zh": "他曾建議科學家只關注影響力軸線，因為即便失敗也是在解決對的問題；他也認為成年人不需要金牌獎勵。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-27T05:05:00+00:00",
-   "comment_tries": 1,
-   "score": 80,
-   "comments_count": 7,
-   "last_seen": "2026-11-27T13:04:51+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50651099": {
-   "id": 50651099,
-   "title": "Show HN: Olumino, a Markdown notes and spaced repetition app",
-   "url": "https://olumino.app",
-   "domain": "olumino.app",
-   "hn_url": "https://news.ycombinator.com/item?id=50651099",
-   "is_hn_post": false,
-   "by": "Wiyseful",
-   "posted_at": "2026-11-26T03:33:06+00:00",
-   "first_seen": "2026-11-26T21:04:54+00:00",
-   "removed": false,
-   "title_zh": "Show HN：Olumino，結合 Markdown 筆記與間距重複機制的學習應用程式",
-   "summary_zh": "這是一款網頁應用程式，允許使用者將筆記轉化為抽認卡，並透過基於 FSRS-7 演算法的間距重複（spaced repetition）機制安排複習排程。它支援匯入 Anki 牌組、發布課程與多種語言發音功能。",
-   "summary_en": "This is a web application that allows users to turn notes into flashcards and schedule reviews using a spaced repetition mechanism based on the FSRS-7 algorithm. It supports importing Anki decks, publishing classes, and multilingual text-to-speech features.",
-   "translated_at": "2026-11-26T21:05:00+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "_ache_",
-     "url": "https://news.ycombinator.com/item?id=50662640",
-     "summary_zh": "自己也做過類似的閃卡（flashcard）系統，學習各國國旗非常有成就感，但介面與使用者體驗（UX）有改善空間，並採用 FSRS-6 而非 7，好奇目前支援狀況如何。"
-    },
-    {
-     "by": "andai",
-     "url": "https://news.ycombinator.com/item?id=50661150",
-     "summary_zh": "我很喜歡滑動手勢，這讓我想起自己曾做過與 Anki 目標完全相反的工具，Anki 追求極小化學習時間，卻也最大化了痛苦與遺忘，而我希望增加重複頻率以提升流暢度。"
-    },
-    {
-     "by": "kenrick95",
-     "url": "https://news.ycombinator.com/item?id=50661983",
-     "summary_zh": "網站介面乾淨且支援滑動操作，預設只提供兩種選項能避免決策疲勞，而且不需要登入就能直接體驗很棒，不過卡片上的重現時間可能會讓人忍不住對自己說謊。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-27T05:05:00+00:00",
-   "comment_tries": 1,
-   "score": 125,
-   "comments_count": 69,
-   "last_seen": "2026-11-27T13:04:51+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50651430": {
-   "id": 50651430,
-   "title": "NormalScript: A perfectly normal scripting language",
-   "url": "https://psychoscript.com/",
-   "domain": "psychoscript.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50651430",
-   "is_hn_post": false,
-   "by": "hn-aarvin",
-   "posted_at": "2026-11-26T04:32:26+00:00",
-   "first_seen": "2026-11-26T21:04:54+00:00",
-   "removed": false,
-   "title_zh": "NormalScript：一個完全正常的腳本語言",
-   "summary_zh": "這是一套專為 Node.js 與 Bun 設計的輕量級 JavaScript 虛擬機器，允許開發者直接在應用程式中執行腳本與代理程式碼。它支援將執行狀態序列化並隨時暫停或恢復，非常適合用來實作外掛程式或工作流程。",
-   "summary_en": "This is a lightweight JavaScript virtual machine designed for Node.js and Bun that allows developers to run scripts and agent code directly within their applications. It supports serializing execution state to suspend and resume at any time, making it ideal for implementing plugins or workflows.",
-   "translated_at": "2026-11-26T21:05:02+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "andai",
-     "url": "https://news.ycombinator.com/item?id=50659429",
-     "summary_zh": "現在網頁上顯示為「PsychoScript」，而且似乎會根據繪圖晶片（GPU）組態改變頁面標題與內容。"
-    },
-    {
-     "by": "lioeters",
-     "url": "https://news.ycombinator.com/item?id=50654539",
-     "summary_zh": "令人印象深刻且腦洞大開，雖然最後讓瀏覽器當機了但非常值得，網站本身是開放原始碼的。"
-    },
-    {
-     "by": "hn-aarvin",
-     "url": "https://news.ycombinator.com/item?id=50651461",
-     "summary_zh": "點擊笑臉所顯示的視覺化效果，絕對是網路上看過最酷的東西之一。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-27T05:05:00+00:00",
-   "comment_tries": 1,
-   "score": 127,
-   "comments_count": 30,
-   "last_seen": "2026-11-27T13:04:51+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -1281,98 +1051,6 @@
    "score": 365,
    "comments_count": 115,
    "last_seen": "2026-11-27T19:04:54+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50664191": {
-   "id": 50664191,
-   "title": "European Commission Declares Browser Competition a Digital Markets Act Priority",
-   "url": "https://open-web-advocacy.org/es/blog/commission-responds-declares-browser-competition-a-dma-priority/",
-   "domain": "open-web-advocacy.org",
-   "hn_url": "https://news.ycombinator.com/item?id=50664191",
-   "is_hn_post": false,
-   "by": "anilgulecha",
-   "posted_at": "2026-11-27T08:11:46+00:00",
-   "first_seen": "2026-11-27T11:05:04+00:00",
-   "removed": false,
-   "title_zh": "歐盟執委會宣告瀏覽器競爭為數位市場法優先事項",
-   "summary_zh": "歐盟執委會回應開放網路倡導組織的公開信，指出瀏覽器是通往網路的主要入口。官方強調促進瀏覽器競爭是數位市場法的核心優先事項之一，並正與相關方交涉以確保對手瀏覽器能在 iPad 與 iPhone 上與 Safari 公平競爭。",
-   "summary_en": "The European Commission responded to an open letter from open web advocates, noting that browsers are the primary entry point to the web. Officials emphasized that promoting browser competition is a core priority of the Digital Markets Act, and they are in talks to ensure rival browsers can fairly compete with Safari on iPhones and iPads.",
-   "translated_at": "2026-11-27T11:05:10+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "Ungh",
-     "url": "https://news.ycombinator.com/item?id=50665568",
-     "summary_zh": "這是一件大事，目前 iOS 上的 Safari 表現糟糕且充滿渲染錯誤，而且底層強制使用 WebKit 導致其他瀏覽器也無法改善。唯有透過競爭與像 Firefox 這樣支援完整擴充功能的生態系，才能逼迫廠商修復問題。"
-    },
-    {
-     "by": "CodesInChaos",
-     "url": "https://news.ycombinator.com/item?id=50664839",
-     "summary_zh": "雖然討厭蘋果在 iOS 上強制使用 WebKit，但這也是阻止 Chromium 取得瀏覽器引擎壟斷地位的最後障礙之一。"
-    },
-    {
-     "by": "ksec",
-     "url": "https://news.ycombinator.com/item?id=50669799",
-     "summary_zh": "許多留言都在批評 Safari 與 WebKit 的多標籤記憶體管理和渲染錯誤，但自己在更新到 Safari 18 之後，前十大常用網站的渲染錯誤已經大多消失。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-27T19:05:02+00:00",
-   "comment_tries": 1,
-   "score": 173,
-   "comments_count": 180,
-   "last_seen": "2026-11-27T13:04:51+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50664885": {
-   "id": 50664885,
-   "title": "'Cyber incident' forces UK Gov to take some services offline",
-   "url": "https://www.bbc.co.uk/news/live/c6rrg94lgjrjt",
-   "domain": "bbc.co.uk",
-   "hn_url": "https://news.ycombinator.com/item?id=50664885",
-   "is_hn_post": false,
-   "by": "thorin",
-   "posted_at": "2026-11-27T09:44:37+00:00",
-   "first_seen": "2026-11-27T11:05:04+00:00",
-   "removed": false,
-   "title_zh": "「網路資安事件」迫使英國政府將部分線上服務暫時離線",
-   "summary_zh": "英國勞工與退休金部因遭遇網路資安事件，出於預防考量主動將部分線上服務暫時離線。官方表示常規津貼與退休金發放不受影響，目前也尚無資料外洩的跡象。",
-   "summary_en": "The UK Department for Work and Pensions took several online services offline due to a cyber incident as a precaution. Officials stated that regular benefit and pension payments are unaffected and there is currently no evidence of a data breach.",
-   "translated_at": "2026-11-27T11:05:10+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "NordStreamYacht",
-     "url": "https://news.ycombinator.com/item?id=50665908",
-     "summary_zh": "提及赫曼（Herman）與喬姆斯基（Chomsky）著作《製造共識（Manufacturing Consent）》。亦有留言提供相關檔案連結。"
-    },
-    {
-     "by": "robotswantdata",
-     "url": "https://news.ycombinator.com/item?id=50665436",
-     "summary_zh": "英格蘭銀行（Bank of England）總裁也暗示密碼學領域將有重大突破。"
-    },
-    {
-     "by": "franticgecko3",
-     "url": "https://news.ycombinator.com/item?id=50665272",
-     "summary_zh": "政府呼籲預先準備，英國也召回退役軍人進行演習，有傳聞指稱可能是 P=BQP 或整數分解問題（integer factorization）在 P 類別被破解。這讓人感覺高層與人工智慧實驗室似乎知道有大事即將發生。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-11-27T19:05:02+00:00",
-   "comment_tries": 1,
-   "score": 48,
-   "comments_count": 52,
-   "last_seen": "2026-11-27T11:05:04+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -17167,7 +16845,7 @@
    "comments_done": true,
    "comments_at": "2026-12-02T19:05:29+00:00",
    "comment_tries": 1,
-   "score": 432,
+   "score": 436,
    "comments_count": 299,
    "last_seen": "2026-12-02T19:05:11+00:00",
    "on_front_page": false,
@@ -17259,7 +16937,7 @@
    "comments_done": true,
    "comments_at": "2026-12-02T21:05:13+00:00",
    "comment_tries": 1,
-   "score": 495,
+   "score": 497,
    "comments_count": 719,
    "last_seen": "2026-12-02T17:05:02+00:00",
    "on_front_page": false,
@@ -17305,7 +16983,7 @@
    "comments_done": true,
    "comments_at": "2026-12-02T21:05:13+00:00",
    "comment_tries": 1,
-   "score": 1069,
+   "score": 1071,
    "comments_count": 455,
    "last_seen": "2026-12-02T21:04:59+00:00",
    "on_front_page": false,
@@ -17443,8 +17121,8 @@
    "comments_done": true,
    "comments_at": "2026-12-02T23:05:05+00:00",
    "comment_tries": 1,
-   "score": 2737,
-   "comments_count": 1288,
+   "score": 2741,
+   "comments_count": 1290,
    "last_seen": "2026-12-03T21:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -17582,7 +17260,7 @@
    "comments_at": "2026-12-02T23:05:05+00:00",
    "comment_tries": 1,
    "score": 560,
-   "comments_count": 1667,
+   "comments_count": 1674,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -17668,8 +17346,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 620,
-   "comments_count": 511,
+   "score": 621,
+   "comments_count": 513,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -17715,7 +17393,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 169,
-   "comments_count": 73,
+   "comments_count": 74,
    "last_seen": "2026-12-03T07:04:55+00:00",
    "on_front_page": false,
    "rank": null
@@ -17761,7 +17439,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 227,
-   "comments_count": 252,
+   "comments_count": 254,
    "last_seen": "2026-12-03T11:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -17898,7 +17576,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 106,
+   "score": 107,
    "comments_count": 38,
    "last_seen": "2026-12-03T05:04:55+00:00",
    "on_front_page": false,
@@ -17945,7 +17623,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 113,
-   "comments_count": 590,
+   "comments_count": 598,
    "last_seen": "2026-12-03T07:04:55+00:00",
    "on_front_page": false,
    "rank": null
@@ -17990,7 +17668,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 104,
+   "score": 105,
    "comments_count": 19,
    "last_seen": "2026-12-02T21:04:59+00:00",
    "on_front_page": false,
@@ -18037,7 +17715,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 161,
-   "comments_count": 225,
+   "comments_count": 226,
    "last_seen": "2026-12-02T21:04:59+00:00",
    "on_front_page": false,
    "rank": null
@@ -18129,7 +17807,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 220,
-   "comments_count": 191,
+   "comments_count": 192,
    "last_seen": "2026-12-02T21:04:59+00:00",
    "on_front_page": false,
    "rank": null
@@ -18175,7 +17853,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 132,
-   "comments_count": 23,
+   "comments_count": 24,
    "last_seen": "2026-12-02T19:05:11+00:00",
    "on_front_page": false,
    "rank": null
@@ -18220,7 +17898,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 154,
+   "score": 155,
    "comments_count": 132,
    "last_seen": "2026-12-02T19:05:11+00:00",
    "on_front_page": false,
@@ -18266,7 +17944,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 166,
+   "score": 168,
    "comments_count": 69,
    "last_seen": "2026-12-03T05:04:55+00:00",
    "on_front_page": false,
@@ -18313,7 +17991,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 300,
-   "comments_count": 239,
+   "comments_count": 241,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -18358,7 +18036,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 63,
+   "score": 64,
    "comments_count": 15,
    "last_seen": "2026-12-02T21:04:59+00:00",
    "on_front_page": false,
@@ -18404,8 +18082,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 1132,
-   "comments_count": 325,
+   "score": 1136,
+   "comments_count": 329,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -18451,7 +18129,7 @@
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
    "score": 337,
-   "comments_count": 200,
+   "comments_count": 203,
    "last_seen": "2026-12-02T21:04:59+00:00",
    "on_front_page": false,
    "rank": null
@@ -18496,7 +18174,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T03:05:02+00:00",
    "comment_tries": 1,
-   "score": 869,
+   "score": 870,
    "comments_count": 559,
    "last_seen": "2026-12-03T13:05:09+00:00",
    "on_front_page": false,
@@ -18961,7 +18639,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T05:05:00+00:00",
    "comment_tries": 1,
-   "score": 988,
+   "score": 990,
    "comments_count": 231,
    "last_seen": "2026-12-03T17:05:12+00:00",
    "on_front_page": false,
@@ -19007,8 +18685,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T05:05:00+00:00",
    "comment_tries": 1,
-   "score": 287,
-   "comments_count": 348,
+   "score": 288,
+   "comments_count": 349,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -19053,8 +18731,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T05:05:00+00:00",
    "comment_tries": 1,
-   "score": 179,
-   "comments_count": 55,
+   "score": 181,
+   "comments_count": 56,
    "last_seen": "2026-12-03T11:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -19145,7 +18823,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T05:05:00+00:00",
    "comment_tries": 1,
-   "score": 70,
+   "score": 72,
    "comments_count": 53,
    "last_seen": "2026-12-03T01:05:05+00:00",
    "on_front_page": false,
@@ -19186,7 +18864,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T05:05:00+00:00",
    "comment_tries": 1,
-   "score": 11,
+   "score": 12,
    "comments_count": 2,
    "last_seen": "2026-12-02T23:04:56+00:00",
    "on_front_page": false,
@@ -19232,7 +18910,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T05:05:00+00:00",
    "comment_tries": 1,
-   "score": 184,
+   "score": 186,
    "comments_count": 235,
    "last_seen": "2026-12-03T07:04:55+00:00",
    "on_front_page": false,
@@ -19411,7 +19089,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T09:04:59+00:00",
    "comment_tries": 1,
-   "score": 278,
+   "score": 280,
    "comments_count": 170,
    "last_seen": "2026-12-03T17:05:12+00:00",
    "on_front_page": false,
@@ -19503,8 +19181,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T11:05:07+00:00",
    "comment_tries": 1,
-   "score": 288,
-   "comments_count": 88,
+   "score": 292,
+   "comments_count": 89,
    "last_seen": "2026-12-03T19:05:13+00:00",
    "on_front_page": false,
    "rank": null
@@ -19549,7 +19227,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T11:05:07+00:00",
    "comment_tries": 1,
-   "score": 467,
+   "score": 468,
    "comments_count": 432,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
@@ -19595,7 +19273,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T11:05:07+00:00",
    "comment_tries": 1,
-   "score": 110,
+   "score": 112,
    "comments_count": 45,
    "last_seen": "2026-12-03T13:05:09+00:00",
    "on_front_page": false,
@@ -19641,7 +19319,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T13:05:14+00:00",
    "comment_tries": 1,
-   "score": 145,
+   "score": 146,
    "comments_count": 38,
    "last_seen": "2026-12-03T17:05:12+00:00",
    "on_front_page": false,
@@ -19687,7 +19365,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T13:05:14+00:00",
    "comment_tries": 1,
-   "score": 49,
+   "score": 50,
    "comments_count": 33,
    "last_seen": "2026-12-03T11:05:00+00:00",
    "on_front_page": false,
@@ -19733,8 +19411,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T13:05:14+00:00",
    "comment_tries": 1,
-   "score": 109,
-   "comments_count": 73,
+   "score": 110,
+   "comments_count": 76,
    "last_seen": "2026-12-03T09:04:53+00:00",
    "on_front_page": false,
    "rank": null
@@ -19779,7 +19457,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T13:05:14+00:00",
    "comment_tries": 1,
-   "score": 135,
+   "score": 136,
    "comments_count": 59,
    "last_seen": "2026-12-03T13:05:09+00:00",
    "on_front_page": false,
@@ -19826,7 +19504,7 @@
    "comments_at": "2026-12-03T13:05:14+00:00",
    "comment_tries": 1,
    "score": 43,
-   "comments_count": 64,
+   "comments_count": 65,
    "last_seen": "2026-12-03T07:04:55+00:00",
    "on_front_page": false,
    "rank": null
@@ -19871,8 +19549,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T13:05:14+00:00",
    "comment_tries": 1,
-   "score": 244,
-   "comments_count": 152,
+   "score": 246,
+   "comments_count": 154,
    "last_seen": "2026-12-03T17:05:12+00:00",
    "on_front_page": false,
    "rank": null
@@ -19963,8 +19641,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T15:05:17+00:00",
    "comment_tries": 1,
-   "score": 541,
-   "comments_count": 432,
+   "score": 542,
+   "comments_count": 440,
    "last_seen": "2026-12-03T19:05:13+00:00",
    "on_front_page": false,
    "rank": null
@@ -20009,8 +19687,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T15:05:17+00:00",
    "comment_tries": 1,
-   "score": 38,
-   "comments_count": 35,
+   "score": 39,
+   "comments_count": 37,
    "last_seen": "2026-12-03T13:05:09+00:00",
    "on_front_page": false,
    "rank": null
@@ -20101,7 +19779,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T17:06:50+00:00",
    "comment_tries": 1,
-   "score": 273,
+   "score": 274,
    "comments_count": 89,
    "last_seen": "2026-12-03T23:05:01+00:00",
    "on_front_page": false,
@@ -20239,9 +19917,9 @@
    "comments_done": true,
    "comments_at": "2026-12-03T19:05:49+00:00",
    "comment_tries": 1,
-   "score": 863,
-   "comments_count": 427,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 873,
+   "comments_count": 432,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 12
   },
@@ -20285,7 +19963,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T19:05:49+00:00",
    "comment_tries": 1,
-   "score": 120,
+   "score": 121,
    "comments_count": 47,
    "last_seen": "2026-12-03T21:04:54+00:00",
    "on_front_page": false,
@@ -20331,8 +20009,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T19:05:49+00:00",
    "comment_tries": 1,
-   "score": 1271,
-   "comments_count": 806,
+   "score": 1276,
+   "comments_count": 815,
    "last_seen": "2026-12-03T23:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -20464,8 +20142,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 525,
-   "comments_count": 184,
+   "score": 528,
+   "comments_count": 185,
    "last_seen": "2026-12-03T23:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -20510,8 +20188,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 230,
-   "comments_count": 123,
+   "score": 232,
+   "comments_count": 125,
    "last_seen": "2026-12-04T03:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -20556,8 +20234,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 379,
-   "comments_count": 382,
+   "score": 380,
+   "comments_count": 393,
    "last_seen": "2026-12-03T17:05:12+00:00",
    "on_front_page": false,
    "rank": null
@@ -20602,8 +20280,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 207,
-   "comments_count": 249,
+   "score": 209,
+   "comments_count": 250,
    "last_seen": "2026-12-04T09:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -20694,8 +20372,8 @@
    "comments_done": true,
    "comments_at": "2026-12-03T21:05:06+00:00",
    "comment_tries": 1,
-   "score": 242,
-   "comments_count": 63,
+   "score": 250,
+   "comments_count": 66,
    "last_seen": "2026-12-04T09:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -20777,7 +20455,7 @@
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 2,
    "score": 123,
-   "comments_count": 152,
+   "comments_count": 153,
    "last_seen": "2026-12-03T15:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -20822,11 +20500,11 @@
    "comments_done": true,
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 1,
-   "score": 445,
-   "comments_count": 151,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 454,
+   "comments_count": 157,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 16
+   "rank": 17
   },
   "50748168": {
    "id": 50748168,
@@ -20868,11 +20546,11 @@
    "comments_done": true,
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 1,
-   "score": 681,
-   "comments_count": 540,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 707,
+   "comments_count": 565,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 8
+   "rank": 6
   },
   "50747624": {
    "id": 50747624,
@@ -20914,11 +20592,11 @@
    "comments_done": true,
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 1,
-   "score": 510,
-   "comments_count": 170,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 521,
+   "comments_count": 176,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 15
+   "rank": 16
   },
   "50713045": {
    "id": 50713045,
@@ -20960,11 +20638,11 @@
    "comments_done": true,
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 1,
-   "score": 187,
-   "comments_count": 63,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 192,
+   "comments_count": 71,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 30
+   "rank": 29
   },
   "50746009": {
    "id": 50746009,
@@ -21006,7 +20684,7 @@
    "comments_done": true,
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 1,
-   "score": 139,
+   "score": 144,
    "comments_count": 52,
    "last_seen": "2026-12-04T03:04:56+00:00",
    "on_front_page": false,
@@ -21053,7 +20731,7 @@
    "comments_at": "2026-12-03T23:05:19+00:00",
    "comment_tries": 1,
    "score": 19,
-   "comments_count": 42,
+   "comments_count": 43,
    "last_seen": "2026-12-03T17:05:12+00:00",
    "on_front_page": false,
    "rank": null
@@ -21180,8 +20858,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 2,
-   "score": 319,
-   "comments_count": 226,
+   "score": 323,
+   "comments_count": 231,
    "last_seen": "2026-12-03T21:04:54+00:00",
    "on_front_page": false,
    "rank": null
@@ -21226,11 +20904,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 904,
-   "comments_count": 232,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 921,
+   "comments_count": 241,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 17
+   "rank": 20
   },
   "50749139": {
    "id": 50749139,
@@ -21272,11 +20950,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 891,
-   "comments_count": 302,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 925,
+   "comments_count": 316,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 10
+   "rank": 7
   },
   "50750276": {
    "id": 50750276,
@@ -21318,11 +20996,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 444,
-   "comments_count": 76,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 456,
+   "comments_count": 84,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 14
+   "rank": 15
   },
   "50736311": {
    "id": 50736311,
@@ -21364,11 +21042,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 216,
-   "comments_count": 60,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 223,
+   "comments_count": 61,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 21
+   "rank": 22
   },
   "50702816": {
    "id": 50702816,
@@ -21410,7 +21088,7 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 132,
+   "score": 134,
    "comments_count": 48,
    "last_seen": "2026-12-04T05:05:06+00:00",
    "on_front_page": false,
@@ -21456,8 +21134,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 82,
-   "comments_count": 46,
+   "score": 87,
+   "comments_count": 48,
    "last_seen": "2026-12-04T01:05:46+00:00",
    "on_front_page": false,
    "rank": null
@@ -21502,11 +21180,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 230,
-   "comments_count": 120,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 235,
+   "comments_count": 127,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 19
+   "rank": 21
   },
   "50749455": {
    "id": 50749455,
@@ -21548,7 +21226,7 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 66,
+   "score": 68,
    "comments_count": 5,
    "last_seen": "2026-12-03T19:05:13+00:00",
    "on_front_page": false,
@@ -21594,8 +21272,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 164,
-   "comments_count": 15,
+   "score": 165,
+   "comments_count": 16,
    "last_seen": "2026-12-04T03:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -21640,7 +21318,7 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 111,
+   "score": 113,
    "comments_count": 96,
    "last_seen": "2026-12-03T19:05:13+00:00",
    "on_front_page": false,
@@ -21681,8 +21359,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 21,
-   "comments_count": 4,
+   "score": 23,
+   "comments_count": 5,
    "last_seen": "2026-12-03T19:05:13+00:00",
    "on_front_page": false,
    "rank": null
@@ -21727,8 +21405,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T01:05:59+00:00",
    "comment_tries": 1,
-   "score": 62,
-   "comments_count": 29,
+   "score": 63,
+   "comments_count": 31,
    "last_seen": "2026-12-03T19:05:13+00:00",
    "on_front_page": false,
    "rank": null
@@ -21773,8 +21451,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T03:05:06+00:00",
    "comment_tries": 1,
-   "score": 468,
-   "comments_count": 210,
+   "score": 475,
+   "comments_count": 212,
    "last_seen": "2026-12-04T06:50:40+00:00",
    "on_front_page": false,
    "rank": null
@@ -21819,11 +21497,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T03:05:06+00:00",
    "comment_tries": 1,
-   "score": 169,
-   "comments_count": 66,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 173,
+   "comments_count": 71,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 22
+   "rank": 23
   },
   "50751970": {
    "id": 50751970,
@@ -21865,11 +21543,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T03:05:06+00:00",
    "comment_tries": 1,
-   "score": 342,
-   "comments_count": 72,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 355,
+   "comments_count": 85,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 11
+   "rank": 10
   },
   "50747426": {
    "id": 50747426,
@@ -21911,9 +21589,9 @@
    "comments_done": true,
    "comments_at": "2026-12-04T03:05:06+00:00",
    "comment_tries": 1,
-   "score": 135,
-   "comments_count": 42,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 138,
+   "comments_count": 45,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 25
   },
@@ -21957,9 +21635,9 @@
    "comments_done": true,
    "comments_at": "2026-12-04T03:05:06+00:00",
    "comment_tries": 1,
-   "score": 157,
-   "comments_count": 48,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 166,
+   "comments_count": 54,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 26
   },
@@ -22003,7 +21681,7 @@
    "comments_done": true,
    "comments_at": "2026-12-04T03:05:06+00:00",
    "comment_tries": 1,
-   "score": 44,
+   "score": 46,
    "comments_count": 13,
    "last_seen": "2026-12-04T01:05:46+00:00",
    "on_front_page": false,
@@ -22095,11 +21773,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T05:05:12+00:00",
    "comment_tries": 1,
-   "score": 314,
-   "comments_count": 223,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 329,
+   "comments_count": 240,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 28
+   "rank": 30
   },
   "50752383": {
    "id": 50752383,
@@ -22141,7 +21819,7 @@
    "comments_done": true,
    "comments_at": "2026-12-04T05:05:12+00:00",
    "comment_tries": 1,
-   "score": 249,
+   "score": 252,
    "comments_count": 229,
    "last_seen": "2026-12-03T23:05:01+00:00",
    "on_front_page": false,
@@ -22234,7 +21912,7 @@
    "comments_at": "2026-12-04T05:05:12+00:00",
    "comment_tries": 1,
    "score": 113,
-   "comments_count": 50,
+   "comments_count": 53,
    "last_seen": "2026-12-03T23:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -22279,11 +21957,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 617,
-   "comments_count": 297,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 670,
+   "comments_count": 328,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 5
+   "rank": 8
   },
   "50752625": {
    "id": 50752625,
@@ -22325,9 +22003,9 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 101,
-   "comments_count": 25,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 116,
+   "comments_count": 29,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 27
   },
@@ -22371,8 +22049,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 53,
-   "comments_count": 47,
+   "score": 55,
+   "comments_count": 49,
    "last_seen": "2026-12-04T03:04:56+00:00",
    "on_front_page": false,
    "rank": null
@@ -22417,7 +22095,7 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 41,
+   "score": 44,
    "comments_count": 15,
    "last_seen": "2026-12-04T09:04:58+00:00",
    "on_front_page": false,
@@ -22463,8 +22141,8 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 175,
-   "comments_count": 169,
+   "score": 184,
+   "comments_count": 178,
    "last_seen": "2026-12-04T09:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -22545,11 +22223,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 741,
-   "comments_count": 166,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 789,
+   "comments_count": 178,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 13
+   "rank": 14
   },
   "50753804": {
    "id": 50753804,
@@ -22591,11 +22269,11 @@
    "comments_done": true,
    "comments_at": "2026-12-04T09:05:02+00:00",
    "comment_tries": 1,
-   "score": 237,
-   "comments_count": 668,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 258,
+   "comments_count": 734,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 29
+   "rank": 28
   },
   "50754944": {
    "id": 50754944,
@@ -22653,15 +22331,21 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 99,
-   "comments_count": 3,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "mcraiha",
+     "url": "https://news.ycombinator.com/item?id=50757045",
+     "summary_zh": "Hacker News 應該修正 Memtest86+ 與 Memtest86 是兩個獨立產品的問題。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-04T13:05:00+00:00",
+   "comment_tries": 1,
+   "score": 110,
+   "comments_count": 4,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 7
+   "rank": 9
   },
   "50755775": {
    "id": 50755775,
@@ -22683,10 +22367,16 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
+   "comments": [
+    {
+     "by": "dang",
+     "url": "https://news.ycombinator.com/item?id=50756738",
+     "summary_zh": "討論串已經移動至其他網址。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-04T13:05:00+00:00",
+   "comment_tries": 1,
    "score": 30,
    "comments_count": 1,
    "last_seen": "2026-12-04T05:05:06+00:00",
@@ -22713,13 +22403,29 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 92,
-   "comments_count": 39,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "sedictious",
+     "url": "https://news.ycombinator.com/item?id=50759703",
+     "summary_zh": "背誦資訊有助於在大腦中建立心智模型與關聯圖，讓後續的學習與模式辨識更有效率，並非只是記住無用的事實。"
+    },
+    {
+     "by": "tniemi",
+     "url": "https://news.ycombinator.com/item?id=50758004",
+     "summary_zh": "人類外包智力並非新鮮事，從過去紙本標準函式庫到蘇格拉底對文字的質疑，這場爭論一直都存在。"
+    },
+    {
+     "by": "jason-song",
+     "url": "https://news.ycombinator.com/item?id=50755361",
+     "summary_zh": "越來越覺得自己只是一個會寫提示詞（prompt）的人。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-04T13:05:00+00:00",
+   "comment_tries": 1,
+   "score": 115,
+   "comments_count": 52,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 18
   },
@@ -22743,15 +22449,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 231,
-   "comments_count": 190,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "CoolestBeans",
+     "url": "https://news.ycombinator.com/item?id=50757050",
+     "summary_zh": "這並非單純 OpenAI 的失敗，而是整體人工智慧基礎建設融資環境收緊的自然發展，若甲骨文（Oracle）的債務被降級為垃圾級，真正的金融風暴才正要開始。"
+    },
+    {
+     "by": "smuhakg",
+     "url": "https://news.ycombinator.com/item?id=50756896",
+     "summary_zh": "過去少見由企業市場轉向消費市場成功的案例，且 Claude 成本高昂但性價比存疑，在企業極力節省成本的趨勢下難以持續。"
+    },
+    {
+     "by": "Cyclical",
+     "url": "https://news.ycombinator.com/item?id=50756885",
+     "summary_zh": "《Futurism》等未來主義媒體近年來的文章立場出現強烈轉變，對新興科技與科技產業抱持強烈質疑，現象頗為奇特。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-04T13:05:00+00:00",
+   "comment_tries": 1,
+   "score": 278,
+   "comments_count": 231,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 20
+   "rank": 24
   },
   "50756729": {
    "id": 50756729,
@@ -22773,15 +22495,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 268,
-   "comments_count": 145,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "comments": [
+    {
+     "by": "r721",
+     "url": "https://news.ycombinator.com/item?id=50757141",
+     "summary_zh": "Chrome 停止信任 ECDSA P-256 的時間點，剛好與密碼學界傳出 P-256 被破解的消息不謀而合。"
+    },
+    {
+     "by": "erk__",
+     "url": "https://news.ycombinator.com/item?id=50757252",
+     "summary_zh": "Mozilla Firefox 也發布了類似的後量子（post-quantum）轉型文章可供對照。"
+    },
+    {
+     "by": "Koffiepoeder",
+     "url": "https://news.ycombinator.com/item?id=50757840",
+     "summary_zh": "好奇為什麼所有瀏覽器都採用混合式的 X25519MLKEM768，而不是美國國家安全局（NSA）建議的規格，是否與網路封包的最大傳輸單元（MTU）等實際限制有關？"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-04T13:05:00+00:00",
+   "comment_tries": 1,
+   "score": 325,
+   "comments_count": 181,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 2
+   "rank": 3
   },
   "50741720": {
    "id": 50741720,
@@ -22803,15 +22541,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 44,
-   "comments_count": 21,
+   "comments": [
+    {
+     "by": "rohityadavcloud",
+     "url": "https://news.ycombinator.com/item?id=50759739",
+     "summary_zh": "非常令人驚豔的專案，尤其是親手撰寫程式碼，不禁讓人回想青少年時期都在做什麼。"
+    },
+    {
+     "by": "p0w3n3d",
+     "url": "https://news.ycombinator.com/item?id=50760018",
+     "summary_zh": "這真的非常令人印象深刻。"
+    },
+    {
+     "by": "anilgulecha",
+     "url": "https://news.ycombinator.com/item?id=50757293",
+     "summary_zh": "好奇這個作業系統是否能透過 WebAssembly 編譯並在瀏覽器中開機，且底層是否相容於 POSIX 標準？"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-04T13:05:00+00:00",
+   "comment_tries": 1,
+   "score": 50,
+   "comments_count": 26,
    "last_seen": "2026-12-04T11:04:54+00:00",
-   "on_front_page": true,
-   "rank": 23
+   "on_front_page": false,
+   "rank": null
   },
   "50757517": {
    "id": 50757517,
@@ -22837,11 +22591,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 180,
-   "comments_count": 158,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 227,
+   "comments_count": 197,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 9
+   "rank": 11
   },
   "50757204": {
    "id": 50757204,
@@ -22867,11 +22621,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 105,
-   "comments_count": 71,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 138,
+   "comments_count": 95,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 6
+   "rank": 13
   },
   "50758376": {
    "id": 50758376,
@@ -22897,9 +22651,9 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 88,
-   "comments_count": 20,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 170,
+   "comments_count": 33,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 1
   },
@@ -22927,11 +22681,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 34,
-   "comments_count": 8,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 99,
+   "comments_count": 36,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 3
+   "rank": 2
   },
   "50757548": {
    "id": 50757548,
@@ -22957,9 +22711,9 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 78,
-   "comments_count": 33,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 168,
+   "comments_count": 97,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
    "rank": 4
   },
@@ -22987,11 +22741,41 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 24,
-   "comments_count": 2,
-   "last_seen": "2026-12-04T11:04:54+00:00",
+   "score": 53,
+   "comments_count": 8,
+   "last_seen": "2026-12-04T13:04:57+00:00",
    "on_front_page": true,
-   "rank": 24
+   "rank": 19
+  },
+  "50760079": {
+   "id": 50760079,
+   "title": "Ask HN: What non-AI products are you working on?",
+   "url": "https://news.ycombinator.com/item?id=50760079",
+   "domain": "news.ycombinator.com",
+   "hn_url": "https://news.ycombinator.com/item?id=50760079",
+   "is_hn_post": true,
+   "by": "simonkk",
+   "posted_at": "2026-12-04T12:52:27+00:00",
+   "first_seen": "2026-12-04T13:04:57+00:00",
+   "removed": false,
+   "title_zh": "請教 Hacker News：各位正在開發哪些非人工智慧的產品？",
+   "summary_zh": "許多產品其實根本不需要人工智慧（AI）功能。探討在人工智慧熱潮下，開發者們正在製作哪些傳統軟體或硬體。",
+   "summary_en": "Many products do not need AI features at all. It explores what traditional software or hardware developers are building amidst the artificial intelligence craze.",
+   "translated_at": "2026-12-04T13:05:00+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 19,
+   "comments_count": 12,
+   "last_seen": "2026-12-04T13:04:57+00:00",
+   "on_front_page": true,
+   "rank": 5
   }
  },
  "translate_fail_streak": 0
