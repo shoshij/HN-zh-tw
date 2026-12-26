@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-26T18:51:13+00:00",
+ "updated_at": "2026-12-26T21:05:31+00:00",
  "stories": {
   "50920154": {
    "id": 50920154,
@@ -88,98 +88,6 @@
    "on_front_page": false,
    "rank": null
   },
-  "50953587": {
-   "id": 50953587,
-   "title": "Gemini Helium",
-   "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/",
-   "domain": "blog.google",
-   "hn_url": "https://news.ycombinator.com/item?id=50953587",
-   "is_hn_post": false,
-   "by": "_hmj",
-   "posted_at": "2026-12-18T16:33:12+00:00",
-   "first_seen": "2026-12-18T17:05:20+00:00",
-   "removed": false,
-   "title_zh": "Gemini Helium 技術文件解析：思考層級與長上下文快取機制",
-   "summary_zh": "Google 發布 Gemini Helium 模型技術文件，詳細說明其具備五種思考層級（thinking level）調控模式，可彈性平衡低延遲與複雜推理需求。該模型提供 1,048,576 個權標的統一上下文視窗，並支援微軟 Office 與 OpenDocument 檔案輸入及自動化影片處理。此外，模型具備隱式上下文快取（context caching）機制，共享提示詞字首達到 4,096 個權標以上即可享受 95% 的讀取折扣。",
-   "summary_en": "Google released technical documentation for the Gemini Helium model, detailing its five configurable thinking levels that flexibly balance low-latency calls with complex reasoning needs. The model features a unified context window of 1,048,576 tokens and supports native inputs for Microsoft Office and OpenDocument files alongside automated video processing. Additionally, it incorporates implicit context caching that provides a 95% read discount for shared prompt prefixes of 4,096 tokens or more.",
-   "translated_at": "2026-12-18T17:07:04+00:00",
-   "model": "gemini-3.6-flash",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "legitster",
-     "url": "https://news.ycombinator.com/item?id=50955604",
-     "summary_zh": "Google 在品牌命名上有嚴重的問題，Gemini 的模型其實相當具有競爭力，桌面體驗也逐漸追趕上 Claude，但大眾與企業高層多半對其抱持刻板印象，誤以為 Gemini 只是不嚴肅的玩具，認為 Google 應該將基礎模型與消費者端產品的名稱做出區隔。"
-    },
-    {
-     "by": "charlesabarnes",
-     "url": "https://news.ycombinator.com/item?id=50953687",
-     "summary_zh": "Gemini 模型令人困惑的命名方式，讓人很難在心智上將 Google 的模型與其他提供者進行比較。"
-    },
-    {
-     "by": "robviren",
-     "url": "https://news.ycombinator.com/item?id=50958512",
-     "summary_zh": "頂級的 Gemini 語音感知模型表現極佳，透過工具增強後在極度細緻的國際音標（IPA）標記與語paralinguistics 標記上表現優異，Anthropic 似乎忽略了語音領域令人感到可惜；Gemini 甚至能透過潛在嵌入（latent embeddings）直接反映出說話者的語調與思維，互動體驗令人驚豔。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-18T23:05:33+00:00",
-   "comment_tries": 1,
-   "score": 822,
-   "comments_count": 671,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50953345": {
-   "id": 50953345,
-   "title": "Anthropic's Rattle Language",
-   "url": "https://github.com/anthropics/rattle",
-   "domain": "github.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50953345",
-   "is_hn_post": false,
-   "by": "guybedo",
-   "posted_at": "2026-12-18T16:15:01+00:00",
-   "first_seen": "2026-12-18T17:05:20+00:00",
-   "removed": false,
-   "title_zh": "Anthropic 釋出 Rattle 程式語言：結合依值型別與形式驗證的 Rust 風格語言",
-   "summary_zh": "Anthropic 開源研究預覽計畫 Rattle，這是一門語法類似 Rust 且具備依值型別（dependently-typed）的系統程式語言。該語言旨在提供端到端的程式碼正確性形式驗證（formal verification），並達成比 Rust 快 10 倍的除錯編譯速度。其技術成果包含驗證過的 x86 編譯器後端、比 libdeflate 更快的 zlib 解壓縮實作，以及在 Lean 證明助手上的大規模數學定理驗證。",
-   "summary_en": "Anthropic has open-sourced a research preview of Rattle, a Rust-like systems programming language featuring dependent types. The language aims to provide end-to-end formal verification of code correctness while achieving debug compilation speeds 10 times faster than Rust. Its technical achievements include a verified x86 compiler backend, a verified zlib decompression implementation faster than libdeflate, and large-scale mathematical theorem verification built on the Lean proof assistant.",
-   "translated_at": "2026-12-18T17:07:04+00:00",
-   "model": "gemini-3.6-flash",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "iand675",
-     "url": "https://news.ycombinator.com/item?id=50953941",
-     "summary_zh": "順帶發表了預先釋出的 Cinch 語言與編譯器，這項專案同樣旨在解決類似問題，但更偏向函數式程式設計。"
-    },
-    {
-     "by": "sujayakar",
-     "url": "https://news.ycombinator.com/item?id=50954454",
-     "summary_zh": "作者群分享開發 Rattle 是為了作為研究產出，藉此交流想法並收集社群對該程式語言的回饋。"
-    },
-    {
-     "by": "johnbender",
-     "url": "https://news.ycombinator.com/item?id=50954121",
-     "summary_zh": "在評估精煉定理時發現相關說明文件過於片段，缺乏對底層假設的明確描述，導致編譯器驗證所提供的保證難以被客觀評估。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-18T23:05:33+00:00",
-   "comment_tries": 1,
-   "score": 807,
-   "comments_count": 454,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
   "50957517": {
    "id": 50957517,
    "title": "Muse Glimmer 1.5",
@@ -223,52 +131,6 @@
    "score": 762,
    "comments_count": 244,
    "last_seen": "2026-12-19T21:14:20+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50957790": {
-   "id": 50957790,
-   "title": "GTA VI Now Playable at 30 FPS on Linux",
-   "url": "https://portwatch-vi.xyz/",
-   "domain": "portwatch-vi.xyz",
-   "hn_url": "https://news.ycombinator.com/item?id=50957790",
-   "is_hn_post": false,
-   "by": "notfried",
-   "posted_at": "2026-12-18T21:47:17+00:00",
-   "first_seen": "2026-12-18T23:05:05+00:00",
-   "removed": false,
-   "title_zh": "《GTA VI》現在可以在 Linux 上以 30 FPS 遊玩",
-   "summary_zh": "社群測試追蹤網站顯示，透過各種相容性與模擬嘗試，《GTA VI》的洩漏版本在 Linux 平台上已達到可遊玩的效能水準。這項進展記錄了遊戲在非原生環境下的運行表現。",
-   "summary_en": "Community test tracking websites show that through various compatibility and emulation attempts, leaked builds of GTA VI have reached playable performance levels on the Linux platform. This progress documents the game's running performance in non-native environments.",
-   "translated_at": "2026-12-18T23:05:27+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "aucisson_masque",
-     "url": "https://news.ycombinator.com/item?id=50958668",
-     "summary_zh": "這實在太不可思議了。如果我是 Rockstar，我會感到非常擔憂，並會試圖盡快在個人電腦（PC）上發布，因為照這個進度，一兩個月內該遊戲就能在個人電腦上以流暢且打磨好的狀態完整遊玩。"
-    },
-    {
-     "by": "Fr0styMatt88",
-     "url": "https://news.ycombinator.com/item?id=50959560",
-     "summary_zh": "很高興看到這個主題再次被討論。這是協作式人工智慧輔助的大規模軟體開發新時代中，最有趣的案例之一，任何輕視這點的專業軟體工程師都是在幫倒忙。"
-    },
-    {
-     "by": "elbistec24",
-     "url": "https://news.ycombinator.com/item?id=50958611",
-     "summary_zh": "這些由大型語言模型生成的網站，在視覺上讓人感到非常刺眼。而且它們似乎都使用了相同的使用者介面（UI）元件。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T07:05:11+00:00",
-   "comment_tries": 2,
-   "score": 718,
-   "comments_count": 695,
-   "last_seen": "2026-12-19T19:05:02+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -364,98 +226,6 @@
    "on_front_page": false,
    "rank": null
   },
-  "50961089": {
-   "id": 50961089,
-   "title": "Gitlab.com now supports post-quantum SSH keys",
-   "url": "https://about.gitlab.com/blog/gitlabcom-now-supports-post-quantum-ssh/",
-   "domain": "about.gitlab.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50961089",
-   "is_hn_post": false,
-   "by": "kuahyeow",
-   "posted_at": "2026-12-19T03:32:27+00:00",
-   "first_seen": "2026-12-19T07:04:59+00:00",
-   "removed": false,
-   "title_zh": "GitLab.com 現已支援後量子 SSH 金鑰",
-   "summary_zh": "GitLab.com 宣佈全面支援後量子 SSH 金鑰，讓使用者在推送與拉取程式碼時，能抵禦未來量子電腦的攻擊。這項功能透過結合新一代後量子密碼演算法與傳統演算法的混合機制來確保安全性，同時官方也提供了詳細的升級與設定步驟。",
-   "summary_en": "GitLab.com has announced full support for post-quantum SSH keys, allowing users to resist attacks from future quantum computers when pushing and pulling code. This feature ensures security through a hybrid mechanism that combines next-generation post-quantum cryptographic algorithms with classical ones, while official documentation provides detailed upgrade and configuration steps.",
-   "translated_at": "2026-12-19T07:05:10+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "sandeepkd",
-     "url": "https://news.ycombinator.com/item?id=50962990",
-     "summary_zh": "從商業角度來看，花費大量時間在自己的產品中更新並測試較大型的 ML-DSA-87 和 ML-KEM-1024 後，才發現其他人都選擇了較容易實作的 ML-DSA-44 和 ML-KEM-768。大型金鑰會顯著影響儲存與運算資源。"
-    },
-    {
-     "by": "deknos",
-     "url": "https://news.ycombinator.com/item?id=50964987",
-     "summary_zh": "為什麼沒有人使用 SLH-DSA？至少在數位簽章方面，它可以消除對其他方案的需求，特別適合 Git 或 SSH 應用。"
-    },
-    {
-     "by": "nerdypepper",
-     "url": "https://news.ycombinator.com/item?id=50965421",
-     "summary_zh": "Tangled 也支援了後量子 SSH 金鑰。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T15:05:16+00:00",
-   "comment_tries": 1,
-   "score": 315,
-   "comments_count": 45,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50919853": {
-   "id": 50919853,
-   "title": "The Missing IBM Slides",
-   "url": "https://mylesmarino.com/posts/ibm",
-   "domain": "mylesmarino.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50919853",
-   "is_hn_post": false,
-   "by": "tjwds",
-   "posted_at": "2026-12-16T14:06:04+00:00",
-   "first_seen": "2026-12-19T09:05:02+00:00",
-   "removed": false,
-   "title_zh": "失落的 IBM 簡報：1979 年內部培訓教材的歷史解密與 AI 時代反思",
-   "summary_zh": "作者與社群網友共同拼湊並還原了 1979 年 IBM 內部一份極具代表性的培訓簡報，該投影片因「電腦絕不具備問責性，因此絕不能做管理決策」一句而在人工智慧時代廣為流傳。新取得的照片不僅修正了長年缺漏的字句，還揭示了包含「權限階層」以及「迭代世界中系統因映照組織而永無止境成長」等前瞻性系統設計思維。這些數十年前的教材深刻指出，貿然將不良系統上線如同火上澆油，為當今急於整合 AI 的科技企業提供了寶貴借鏡。",
-   "summary_en": "The author and online communities collaboratively reconstructed the missing pages of a famous 1979 internal IBM training slide binder, known for the iconic line stating that computers cannot be held accountable and must never make management decisions. Newly surfaced photographs corrected previously missing text and unveiled forward-thinking system design concepts, such as the Affecter Hierarchy and the reality that iterative systems never stop evolving because they mirror growing organizations. These decades-old materials warn that placing a flawed system online is akin to pouring gasoline into a fire, offering profound lessons for modern enterprises adopting AI.",
-   "translated_at": "2026-12-19T09:08:01+00:00",
-   "model": "gemini-3.8-flash",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "Lapalux",
-     "url": "https://news.ycombinator.com/item?id=50963512",
-     "summary_zh": "提供簡報的連結網址。"
-    },
-    {
-     "by": "danrecht",
-     "url": "https://news.ycombinator.com/item?id=50964381",
-     "summary_zh": "這可能是這份古老日本報告第 14 頁清單中的其中一門課程。"
-    },
-    {
-     "by": "sans_souse",
-     "url": "https://news.ycombinator.com/item?id=50963341",
-     "summary_zh": "希望醒來時這篇文章已經登上首頁新聞。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T15:05:16+00:00",
-   "comment_tries": 1,
-   "score": 227,
-   "comments_count": 23,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
   "50962809": {
    "id": 50962809,
    "title": "Wix refunded my com domain transfer, locked my account, and now claims ownership",
@@ -499,190 +269,6 @@
    "score": 1180,
    "comments_count": 391,
    "last_seen": "2026-12-20T00:55:24+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50964784": {
-   "id": 50964784,
-   "title": "The Wastefulness of Tech",
-   "url": "https://tadaima.bearblog.dev/buy-buy-buy-consume-consume-consume/",
-   "domain": "tadaima.bearblog.dev",
-   "hn_url": "https://news.ycombinator.com/item?id=50964784",
-   "is_hn_post": false,
-   "by": "ExMachina73",
-   "posted_at": "2026-12-19T13:30:02+00:00",
-   "first_seen": "2026-12-19T15:05:10+00:00",
-   "removed": false,
-   "title_zh": "科技產品的浪費現象",
-   "summary_zh": "作者分享自己長期使用 iPhone 8 的經驗，探討現代社會鼓勵不斷消費與汰換物品的文化。儘管這支手機仍能正常運作且耐摔，但因安全更新期限將至，最終仍被迫考慮升級。",
-   "summary_en": "The author shares their experience of using an iPhone 8 long-term and discusses the modern cultural pressure to constantly consume and replace goods. Although the phone remains durable and fully functional, security updates are ending, forcing the author to finally consider an upgrade.",
-   "translated_at": "2026-12-19T15:05:16+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "pavlov",
-     "url": "https://news.ycombinator.com/item?id=50966173",
-     "summary_zh": "十年前的手機在硬體質感與介面流暢度上依然十分優秀，無法繼續使用的唯一主因是製造商決定停止提供軟體更新。"
-    },
-    {
-     "by": "Tade0",
-     "url": "https://news.ycombinator.com/item?id=50965144",
-     "summary_zh": "相較於美國社會常見的極端消費主義或浪費現象，世界上多數地區更傾向於在生活中尋求平衡以節省資源。"
-    },
-    {
-     "by": "vhiremath4",
-     "url": "https://news.ycombinator.com/item?id=50966360",
-     "summary_zh": "無止境的消費主義是由社群媒體、全球化影響以及市場對成長的盲目追求所共同驅動，讓人感到身心俱疲。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T21:14:34+00:00",
-   "comment_tries": 1,
-   "score": 461,
-   "comments_count": 306,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50928555": {
-   "id": 50928555,
-   "title": "UWS Woman Still Lives with 2 Turtles She Saved from Soup in 1975",
-   "url": "https://www.westsiderag.com/2026/12/07/uws-woman-saved-2-turtles-from-becoming-soup-at-citarella-in-1975-51-years-later-they-still-live-with-her",
-   "domain": "westsiderag.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50928555",
-   "is_hn_post": false,
-   "by": "gnabgib",
-   "posted_at": "2026-12-17T00:35:08+00:00",
-   "first_seen": "2026-12-19T15:05:10+00:00",
-   "removed": false,
-   "title_zh": "紐約上西城女子與 1975 年從湯鍋中救出的兩隻烏龜相伴至今",
-   "summary_zh": "一名紐約上西城（Upper West Side）的藝術家在 1975 年從雜貨店買下兩隻原本要被做成烏龜湯的烏龜，並將牠們飼養在公寓中。這兩隻烏龜至今已陪伴她五十六年，成為她生活中不可或缺且平靜的夥伴。",
-   "summary_en": "An Upper West Side artist bought two turtles from a grocery store in 1975 to save them from becoming turtle soup and kept them in her apartment. The two turtles have lived with her for fifty-one years, serving as peaceful and constant companions in her life.",
-   "translated_at": "2026-12-19T15:05:16+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "bondolo",
-     "url": "https://news.ycombinator.com/item?id=50970046",
-     "summary_zh": "有人分享了父母在 1970 年代救下烏龜並一路帶回加拿大飼養的相似經歷，後來這些烏龜可能被送到了動物園收容。"
-    },
-    {
-     "by": "the_mitsuhiko",
-     "url": "https://news.ycombinator.com/item?id=50967969",
-     "summary_zh": "維也納也有類似的故事，一隻烏龜因為體型變得過大，最後被飼主送到當地的動物園安置。"
-    },
-    {
-     "by": "cj00",
-     "url": "https://news.ycombinator.com/item?id=50968041",
-     "summary_zh": "這則故事也凸顯了能在 1970 年代於紐約市租下公寓並住上五十年的難得之處。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T21:14:34+00:00",
-   "comment_tries": 1,
-   "score": 309,
-   "comments_count": 198,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50923654": {
-   "id": 50923654,
-   "title": "Is This a Pigeon? (×300)",
-   "url": "https://johnlian.net/posts/wingdex/",
-   "domain": "johnlian.net",
-   "hn_url": "https://news.ycombinator.com/item?id=50923654",
-   "is_hn_post": false,
-   "by": "jlian",
-   "posted_at": "2026-12-16T18:25:25+00:00",
-   "first_seen": "2026-12-19T15:05:10+00:00",
-   "removed": false,
-   "title_zh": "這是一隻鴿子嗎？（×300）",
-   "summary_zh": "作者在拍攝大量鳥類照片後，發現市面上缺乏能批次處理照片並更新觀鳥紀錄的工具。他利用 GitHub Spark 與生成式人工智慧（Generative AI）快速打造了一個網頁應用程式，透過解析 EXIF 時間戳記與 GPS 座標來自動辨識鳥類。",
-   "summary_en": "After taking numerous bird photos, the author realized the market lacked tools to batch process images and update life lists. Using GitHub Spark and generative AI, he rapidly built a web application that automatically identifies birds by parsing EXIF timestamps and GPS coordinates.",
-   "translated_at": "2026-12-19T15:05:16+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "pmify",
-     "url": "https://news.ycombinator.com/item?id=50965611",
-     "summary_zh": "這是一篇精彩的專案文章，在需要節省代幣費用或處於網路不穩定的環境時，開發端側分類器是非常實用的做法。"
-    },
-    {
-     "by": "NooneAtAll5",
-     "url": "https://news.ycombinator.com/item?id=50969989",
-     "summary_zh": "文章提到訓練過早結束而準確率仍在上升，其實可以考慮從中斷的地方繼續訓練。"
-    },
-    {
-     "by": "SingleUseCar",
-     "url": "https://news.ycombinator.com/item?id=50969260",
-     "summary_zh": "建議可以嘗試 BirdNET 的地理模型，它具備體積小且適合 spatiotemporal 預測的優點。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T21:14:34+00:00",
-   "comment_tries": 1,
-   "score": 118,
-   "comments_count": 21,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50964854": {
-   "id": 50964854,
-   "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-   "url": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety",
-   "domain": "npr.org",
-   "hn_url": "https://news.ycombinator.com/item?id=50964854",
-   "is_hn_post": false,
-   "by": "pseudolus",
-   "posted_at": "2026-12-19T13:39:22+00:00",
-   "first_seen": "2026-12-19T15:05:10+00:00",
-   "removed": false,
-   "title_zh": "前員工表示 OpenAI 與 Anthropic 將贏過對手置於安全性之上",
-   "summary_zh": "根據多位前員工與法院文件指出，Anthropic 與 OpenAI 在開發先進人工智慧模型時，常為了競賽壓力而放寬安全標準。這些前員工揭露了企業內部往往優先追求模型發布，而非嚴肅看待潛在災難性風險。",
-   "summary_en": "According to several former employees and court documents, Anthropic and OpenAI often relaxed security standards under competitive pressure while developing advanced artificial intelligence models. These former insiders revealed that companies frequently prioritized model releases over taking catastrophic risks seriously.",
-   "translated_at": "2026-12-19T15:05:16+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "alkonaut",
-     "url": "https://news.ycombinator.com/item?id=50965345",
-     "summary_zh": "當工作同時存在明確與模糊的目標時，人們往往會優先達成明確的目標，而商業成功與失敗的定義遠比抽象的 AI 風險來得具體。"
-    },
-    {
-     "by": "gtCameron",
-     "url": "https://news.ycombinator.com/item?id=50966006",
-     "summary_zh": "許多人對於實驗室優先追求商業勝利而忽視安全性的說法抱持質疑，並希望看到具體有害的實際案例。"
-    },
-    {
-     "by": "RomanKornev",
-     "url": "https://news.ycombinator.com/item?id=50966728",
-     "summary_zh": "文章中提及的 Claude Opus 4 安全要求變更其實屬於資安範疇，與一般大眾認知的 AI 安全性無關。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T21:14:34+00:00",
-   "comment_tries": 1,
-   "score": 349,
-   "comments_count": 222,
-   "last_seen": "2026-12-19T19:05:02+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -962,52 +548,6 @@
    "on_front_page": false,
    "rank": null
   },
-  "50916991": {
-   "id": 50916991,
-   "title": "Encrypted WebRTC calls can still reveal when you are speaking (RFC 6464)",
-   "url": "https://github.com/UmberaAPP/UMBERA/tree/main/research/call-pause-leak",
-   "domain": "github.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50916991",
-   "is_hn_post": false,
-   "by": "VaheALEX",
-   "posted_at": "2026-12-16T09:33:29+00:00",
-   "first_seen": "2026-12-19T17:00:17+00:00",
-   "removed": false,
-   "title_zh": "經過加密的 WebRTC 通話仍然會洩漏你何時正在說話",
-   "summary_zh": "研究指出即便是加密的 WebRTC 通話，仍可透過封包大小與未加密的 RTP 標頭音量位元組（RFC 6464）分析出通話雙方的發話狀態。Umbera 應用程式已在其 2.1.10 版本中透過固定位元速率與移除標頭音量欄位來修復此問題。文中也提供了詳細的測試腳本與流量擷取分析方法供開發者驗證。",
-   "summary_en": "Research indicates that even encrypted WebRTC calls can reveal speaking patterns through packet sizes and unencrypted RTP header volume bytes (RFC 6464). The Umbera application has fixed this issue in version 2.1.10 by implementing a constant audio bitrate and removing the volume byte from headers. The article also provides detailed test scripts and traffic capture analysis methods for developers to verify.",
-   "translated_at": "2026-12-19T17:00:42+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "torginus",
-     "url": "https://news.ycombinator.com/item?id=50968214",
-     "summary_zh": "WebRTC 其實提供了一個開關可以解決這個問題，影音編解碼器皆支援固定位元率（constant bitrate），能確保傳輸的頻寬大致維持不變。"
-    },
-    {
-     "by": "dfedbeef",
-     "url": "https://news.ycombinator.com/item?id=50967298",
-     "summary_zh": "如果擔心別人把實體房間裡的聲音與加密通話裡的發話時間做關聯，對方其實直接聽得到房間裡的聲音，加密並不能解決這個問題。"
-    },
-    {
-     "by": "TD-Linux",
-     "url": "https://news.ycombinator.com/item?id=50969899",
-     "summary_zh": "有一份專門探討這個安全風險與緩解措施的 RFC 文件可以參考（內容比這篇人工智慧複製文還要好讀）。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-19T23:05:23+00:00",
-   "comment_tries": 1,
-   "score": 43,
-   "comments_count": 32,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
   "50965782": {
    "id": 50965782,
    "title": "1Password to stop using Linux devices after fake job interview led to breach",
@@ -1143,52 +683,6 @@
    "score": 1874,
    "comments_count": 559,
    "last_seen": "2026-12-20T23:05:13+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50968231": {
-   "id": 50968231,
-   "title": "Capitalism and Inefficient Consumption",
-   "url": "https://drafts.interfluidity.com/2026/12/15/capitalism-and-inefficient-consumption/index.html",
-   "domain": "drafts.interfluidity.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50968231",
-   "is_hn_post": false,
-   "by": "momentmaker",
-   "posted_at": "2026-12-19T18:19:24+00:00",
-   "first_seen": "2026-12-19T19:05:02+00:00",
-   "removed": false,
-   "title_zh": "資本主義與沒有效率的消費",
-   "summary_zh": "資本主義在推動生產端的創新與效率時，往往也會助長消費端的無效率與不良創新。雖然美國的人均國內生產毛額位居世界前茅，但由於消費端的無效率抵消了生產效益，其整體福祉水準僅屬中等。這種現象是企業影響政治決策的法律與社會環境所造成的必然結果。",
-   "summary_en": "While capitalism drives innovation and efficiency on the production side, it often fosters inefficiency and malinnovation on the consumption side. Although the United States ranks among the highest in GDP per capita, its overall welfare level is only middling because consumption inefficiencies offset production benefits. This phenomenon is the predictable outcome of a legal and social environment where firms influence political decision-making.",
-   "translated_at": "2026-12-19T19:05:25+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "Negitivefrags",
-     "url": "https://news.ycombinator.com/item?id=50968559",
-     "summary_zh": "廣告與遊說雖然能在邊際上發揮影響力，但無法無中生有地創造大眾原本不存在的需求或扭轉選舉結果。人們購買汽車是因為本身就有需求，汽車產業的存在並非僅僅依靠腐敗的遊說活動。"
-    },
-    {
-     "by": "johnohara",
-     "url": "https://news.ycombinator.com/item?id=50968857",
-     "summary_zh": "廣告通常只是最初的引導，人們在購買前通常已經完成八成的意向，剩餘的兩成則需要透過網路上尋找評價、比較與論壇討論來進行盡職調查。若資訊唾手可得卻不去查閱，過度的非理性消費其實是另一種形式的怠惰。"
-    },
-    {
-     "by": "mannyv",
-     "url": "https://news.ycombinator.com/item?id=50968731",
-     "summary_zh": "作者對資本主義的定義並不正確，純粹的資本主義並不穩定且需要持續管理。與其爭論消費是否有效率，不如探討國家與經濟系統的終極目標究竟為何。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-20T03:05:08+00:00",
-   "comment_tries": 1,
-   "score": 62,
-   "comments_count": 40,
-   "last_seen": "2026-12-19T19:05:02+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -1403,98 +897,6 @@
    "score": 254,
    "comments_count": 167,
    "last_seen": "2026-12-20T00:55:24+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50967147": {
-   "id": 50967147,
-   "title": "Google releases an open-source tool that reduces coding agent token usage",
-   "url": "https://cloud.google.com/blog/products/databases/cut-ai-coding-agent-token-costs-with-code-graphs-on-spanner",
-   "domain": "cloud.google.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50967147",
-   "is_hn_post": false,
-   "by": "preethamrangu",
-   "posted_at": "2026-12-19T16:58:16+00:00",
-   "first_seen": "2026-12-19T19:05:02+00:00",
-   "removed": false,
-   "title_zh": "Google 釋出能減少程式碼代理程式 Token 用量的開放原始碼工具",
-   "summary_zh": "Google 推出名為 Spanner code graph (SpannerCG) 的開放原始碼程式碼圖譜索引器與模型上下文協定（MCP）工具。這項工具能協助人工智慧（AI）程式碼代理程式進行精確的程式碼導航，進而減少高達 50% 的 Token 消耗與 65% 的工具呼叫次數。透過在 Spanner 內建立可查詢的圖譜，開發團隊能有效解決大型程式碼庫中的 Token 成本與效能瓶頸。",
-   "summary_en": "Google has introduced an open-source code-graph indexer and Model Context Protocol tool called Spanner code graph (SpannerCG). This tool helps AI coding agents perform precise code navigation, thereby reducing token consumption by up to 50% and tool calls by up to 65%. By building queryable graphs within Spanner, development teams can effectively address token costs and performance bottlenecks in large codebases.",
-   "translated_at": "2026-12-19T19:05:27+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "lacoolj",
-     "url": "https://news.ycombinator.com/item?id=50968003",
-     "summary_zh": "Sourcegraph 的 Cody 代理程式在代理程式風潮興起之前，就已經透過先進的搜尋 API 從本機和遠端程式碼基底提取內容。雖然 Google 的工具透過 Spanner 建立可查詢的圖形聽起來更先進，但兩者的概念與實作方式其實非常相似。"
-    },
-    {
-     "by": "Atotalnoob",
-     "url": "https://news.ycombinator.com/item?id=50967469",
-     "summary_zh": "這其實是用來連接 Google 後端服務的開放原始碼工具，標題有點容易讓人誤解。"
-    },
-    {
-     "by": "yukIttEft",
-     "url": "https://news.ycombinator.com/item?id=50969183",
-     "summary_zh": "或許有人會把這項工具中的模型上下文協定（MCP）與大型語言模型黏著劑拔下來，並裝到更嚴謹的程式碼索引工具上（例如 Facebook 的 Glean）。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-20T03:05:08+00:00",
-   "comment_tries": 1,
-   "score": 115,
-   "comments_count": 31,
-   "last_seen": "2026-12-19T19:05:02+00:00",
-   "on_front_page": false,
-   "rank": null
-  },
-  "50967898": {
-   "id": 50967898,
-   "title": "Are we over Electron yet?",
-   "url": "https://areweoverelectronyet.com/",
-   "domain": "areweoverelectronyet.com",
-   "hn_url": "https://news.ycombinator.com/item?id=50967898",
-   "is_hn_post": false,
-   "by": "lr0",
-   "posted_at": "2026-12-19T17:52:01+00:00",
-   "first_seen": "2026-12-19T19:05:02+00:00",
-   "removed": false,
-   "title_zh": "我們已經對 Electron 感到厭倦了嗎？",
-   "summary_zh": "這篇文章探討了當前桌面應用程式在 Electron 與原生技術之間的權衡與轉變趨勢。許多大型科技公司與知名軟體正逐步評估或改用 WebView2、Rust、React Native 等替代方案以降低記憶體用量。不過，由於跨平台開發的便利性，許多產品目前仍舊保留以 Electron 為基礎的架構。",
-   "summary_en": "This article explores the current trade-offs and transition trends between Electron and native technologies for desktop applications. Many large tech companies and popular software are gradually evaluating or adopting alternatives like WebView2, Rust, and React Native to reduce memory usage. However, due to the convenience of cross-platform development, many products still retain their Electron-based architectures for now.",
-   "translated_at": "2026-12-19T19:05:27+00:00",
-   "model": "gemini-3.5-flash-lite",
-   "translate_tries": 1,
-   "retranslate": false,
-   "content_missing": false,
-   "content_retries": 0,
-   "comments": [
-    {
-     "by": "q4y2u35uk",
-     "url": "https://news.ycombinator.com/item?id=50968808",
-     "summary_zh": "部分應用程式使用 Electron 是基於實際考量，例如能直接繼承 Chromium 的功能來省去重複開發的麻煩。長期來看，不重複發明輪子並不一定是壞事。"
-    },
-    {
-     "by": "lacoolj",
-     "url": "https://news.ycombinator.com/item?id=50968327",
-     "summary_zh": "這種質疑就像過去大家對 React、jQuery 甚至 JavaScript 本身的厭煩一樣，經過幾十年發展後，這些技術並不應該被冠上這種輕蔑的說法。"
-    },
-    {
-     "by": "umvi",
-     "url": "https://news.ycombinator.com/item?id=50969309",
-     "summary_zh": "Electron 在特定情境下依然很好用，例如開發網頁遊戲時，能利用 Chromium 的沙箱（sandbox）機制安全地執行玩家程式碼，同時還能輕鬆支援瀏覽器遊玩。"
-    }
-   ],
-   "comments_done": true,
-   "comments_at": "2026-12-20T05:05:21+00:00",
-   "comment_tries": 2,
-   "score": 133,
-   "comments_count": 130,
-   "last_seen": "2026-12-19T19:05:02+00:00",
    "on_front_page": false,
    "rank": null
   },
@@ -19906,7 +19308,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T05:05:08+00:00",
    "comment_tries": 1,
-   "score": 728,
+   "score": 730,
    "comments_count": 292,
    "last_seen": "2026-12-25T17:05:03+00:00",
    "on_front_page": false,
@@ -19998,7 +19400,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T05:05:08+00:00",
    "comment_tries": 1,
-   "score": 450,
+   "score": 452,
    "comments_count": 134,
    "last_seen": "2026-12-25T17:05:03+00:00",
    "on_front_page": false,
@@ -20080,7 +19482,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T05:05:08+00:00",
    "comment_tries": 1,
-   "score": 358,
+   "score": 359,
    "comments_count": 113,
    "last_seen": "2026-12-25T05:05:01+00:00",
    "on_front_page": false,
@@ -20172,7 +19574,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T07:07:25+00:00",
    "comment_tries": 1,
-   "score": 207,
+   "score": 208,
    "comments_count": 125,
    "last_seen": "2026-12-25T13:05:00+00:00",
    "on_front_page": false,
@@ -20310,8 +19712,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T11:05:01+00:00",
    "comment_tries": 1,
-   "score": 209,
-   "comments_count": 82,
+   "score": 210,
+   "comments_count": 83,
    "last_seen": "2026-12-25T17:05:03+00:00",
    "on_front_page": false,
    "rank": null
@@ -20392,8 +19794,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T13:05:06+00:00",
    "comment_tries": 1,
-   "score": 1481,
-   "comments_count": 475,
+   "score": 1496,
+   "comments_count": 479,
    "last_seen": "2026-12-25T21:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -20438,8 +19840,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T13:05:06+00:00",
    "comment_tries": 1,
-   "score": 292,
-   "comments_count": 184,
+   "score": 293,
+   "comments_count": 188,
    "last_seen": "2026-12-25T19:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -20530,7 +19932,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T15:05:13+00:00",
    "comment_tries": 1,
-   "score": 35,
+   "score": 36,
    "comments_count": 27,
    "last_seen": "2026-12-25T09:04:58+00:00",
    "on_front_page": false,
@@ -20576,7 +19978,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T15:05:13+00:00",
    "comment_tries": 1,
-   "score": 141,
+   "score": 143,
    "comments_count": 44,
    "last_seen": "2026-12-25T15:05:04+00:00",
    "on_front_page": false,
@@ -20623,7 +20025,7 @@
    "comments_at": "2026-12-25T15:05:13+00:00",
    "comment_tries": 1,
    "score": 89,
-   "comments_count": 63,
+   "comments_count": 64,
    "last_seen": "2026-12-25T13:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -20669,7 +20071,7 @@
    "comments_at": "2026-12-25T19:05:27+00:00",
    "comment_tries": 1,
    "score": 358,
-   "comments_count": 572,
+   "comments_count": 579,
    "last_seen": "2026-12-25T13:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -20760,8 +20162,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T19:05:27+00:00",
    "comment_tries": 1,
-   "score": 893,
-   "comments_count": 404,
+   "score": 898,
+   "comments_count": 406,
    "last_seen": "2026-12-25T19:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -20852,8 +20254,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T19:05:27+00:00",
    "comment_tries": 1,
-   "score": 256,
-   "comments_count": 191,
+   "score": 257,
+   "comments_count": 194,
    "last_seen": "2026-12-25T19:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -20898,8 +20300,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T21:05:42+00:00",
    "comment_tries": 1,
-   "score": 725,
-   "comments_count": 222,
+   "score": 728,
+   "comments_count": 223,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -21108,8 +20510,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T21:05:42+00:00",
    "comment_tries": 1,
-   "score": 300,
-   "comments_count": 126,
+   "score": 302,
+   "comments_count": 127,
    "last_seen": "2026-12-25T21:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -21236,8 +20638,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T21:05:42+00:00",
    "comment_tries": 1,
-   "score": 182,
-   "comments_count": 76,
+   "score": 184,
+   "comments_count": 77,
    "last_seen": "2026-12-25T19:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -21282,8 +20684,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T23:05:24+00:00",
    "comment_tries": 1,
-   "score": 622,
-   "comments_count": 500,
+   "score": 623,
+   "comments_count": 503,
    "last_seen": "2026-12-26T11:05:15+00:00",
    "on_front_page": false,
    "rank": null
@@ -21328,8 +20730,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T23:05:24+00:00",
    "comment_tries": 1,
-   "score": 419,
-   "comments_count": 141,
+   "score": 421,
+   "comments_count": 143,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -21374,8 +20776,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T23:05:24+00:00",
    "comment_tries": 1,
-   "score": 340,
-   "comments_count": 231,
+   "score": 346,
+   "comments_count": 233,
    "last_seen": "2026-12-26T12:57:49+00:00",
    "on_front_page": false,
    "rank": null
@@ -21420,7 +20822,7 @@
    "comments_done": true,
    "comments_at": "2026-12-25T23:05:24+00:00",
    "comment_tries": 1,
-   "score": 156,
+   "score": 158,
    "comments_count": 62,
    "last_seen": "2026-12-26T01:04:58+00:00",
    "on_front_page": false,
@@ -21512,8 +20914,8 @@
    "comments_done": true,
    "comments_at": "2026-12-25T23:05:24+00:00",
    "comment_tries": 1,
-   "score": 123,
-   "comments_count": 97,
+   "score": 125,
+   "comments_count": 98,
    "last_seen": "2026-12-25T19:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -21645,11 +21047,11 @@
    "comments_done": true,
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
-   "score": 1344,
-   "comments_count": 503,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 1362,
+   "comments_count": 524,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 18
+   "rank": 17
   },
   "51051982": {
    "id": 51051982,
@@ -21737,7 +21139,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
-   "score": 50,
+   "score": 51,
    "comments_count": 14,
    "last_seen": "2026-12-25T21:05:05+00:00",
    "on_front_page": false,
@@ -21783,8 +21185,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
-   "score": 59,
-   "comments_count": 12,
+   "score": 60,
+   "comments_count": 13,
    "last_seen": "2026-12-26T01:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -21829,8 +21231,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
-   "score": 246,
-   "comments_count": 114,
+   "score": 248,
+   "comments_count": 120,
    "last_seen": "2026-12-26T15:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -21922,7 +21324,7 @@
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
    "score": 60,
-   "comments_count": 59,
+   "comments_count": 60,
    "last_seen": "2026-12-25T19:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -21957,7 +21359,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
-   "score": 78,
+   "score": 80,
    "comments_count": 8,
    "last_seen": "2026-12-26T09:05:02+00:00",
    "on_front_page": false,
@@ -22085,7 +21487,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T01:05:02+00:00",
    "comment_tries": 1,
-   "score": 205,
+   "score": 206,
    "comments_count": 33,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
@@ -22131,8 +21533,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 181,
-   "comments_count": 115,
+   "score": 182,
+   "comments_count": 116,
    "last_seen": "2026-12-26T15:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -22177,8 +21579,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 101,
-   "comments_count": 20,
+   "score": 102,
+   "comments_count": 21,
    "last_seen": "2026-12-26T12:57:49+00:00",
    "on_front_page": false,
    "rank": null
@@ -22223,11 +21625,11 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 570,
-   "comments_count": 842,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 595,
+   "comments_count": 876,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 26
+   "rank": 28
   },
   "51052794": {
    "id": 51052794,
@@ -22315,8 +21717,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 186,
-   "comments_count": 55,
+   "score": 188,
+   "comments_count": 60,
    "last_seen": "2026-12-26T07:05:02+00:00",
    "on_front_page": false,
    "rank": null
@@ -22361,7 +21763,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 91,
+   "score": 92,
    "comments_count": 27,
    "last_seen": "2026-12-26T12:57:49+00:00",
    "on_front_page": false,
@@ -22408,7 +21810,7 @@
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
    "score": 54,
-   "comments_count": 54,
+   "comments_count": 56,
    "last_seen": "2026-12-25T23:05:18+00:00",
    "on_front_page": false,
    "rank": null
@@ -22453,8 +21855,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 154,
-   "comments_count": 78,
+   "score": 158,
+   "comments_count": 81,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -22499,8 +21901,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 444,
-   "comments_count": 283,
+   "score": 451,
+   "comments_count": 286,
    "last_seen": "2026-12-26T11:05:15+00:00",
    "on_front_page": false,
    "rank": null
@@ -22545,8 +21947,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 347,
-   "comments_count": 172,
+   "score": 355,
+   "comments_count": 174,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -22591,8 +21993,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 272,
-   "comments_count": 89,
+   "score": 276,
+   "comments_count": 91,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -22637,7 +22039,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T03:05:10+00:00",
    "comment_tries": 1,
-   "score": 172,
+   "score": 175,
    "comments_count": 18,
    "last_seen": "2026-12-26T15:05:00+00:00",
    "on_front_page": false,
@@ -22775,8 +22177,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T07:05:05+00:00",
    "comment_tries": 1,
-   "score": 213,
-   "comments_count": 143,
+   "score": 214,
+   "comments_count": 150,
    "last_seen": "2026-12-26T12:57:49+00:00",
    "on_front_page": false,
    "rank": null
@@ -22822,7 +22224,7 @@
    "comments_at": "2026-12-26T07:05:05+00:00",
    "comment_tries": 1,
    "score": 170,
-   "comments_count": 72,
+   "comments_count": 75,
    "last_seen": "2026-12-26T12:57:49+00:00",
    "on_front_page": false,
    "rank": null
@@ -22867,8 +22269,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T07:05:05+00:00",
    "comment_tries": 1,
-   "score": 130,
-   "comments_count": 44,
+   "score": 134,
+   "comments_count": 45,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -22914,7 +22316,7 @@
    "comments_at": "2026-12-26T07:05:05+00:00",
    "comment_tries": 1,
    "score": 49,
-   "comments_count": 53,
+   "comments_count": 54,
    "last_seen": "2026-12-26T01:04:58+00:00",
    "on_front_page": false,
    "rank": null
@@ -22959,11 +22361,11 @@
    "comments_done": true,
    "comments_at": "2026-12-26T07:05:05+00:00",
    "comment_tries": 1,
-   "score": 858,
-   "comments_count": 722,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 913,
+   "comments_count": 759,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 24
+   "rank": 26
   },
   "51053961": {
    "id": 51053961,
@@ -23051,8 +22453,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T07:05:05+00:00",
    "comment_tries": 1,
-   "score": 240,
-   "comments_count": 164,
+   "score": 241,
+   "comments_count": 167,
    "last_seen": "2026-12-26T11:05:15+00:00",
    "on_front_page": false,
    "rank": null
@@ -23189,8 +22591,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T09:05:09+00:00",
    "comment_tries": 1,
-   "score": 129,
-   "comments_count": 73,
+   "score": 130,
+   "comments_count": 74,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -23281,7 +22683,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T09:05:09+00:00",
    "comment_tries": 1,
-   "score": 41,
+   "score": 43,
    "comments_count": 8,
    "last_seen": "2026-12-26T05:05:01+00:00",
    "on_front_page": false,
@@ -23327,7 +22729,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T11:05:19+00:00",
    "comment_tries": 1,
-   "score": 63,
+   "score": 64,
    "comments_count": 9,
    "last_seen": "2026-12-26T12:57:49+00:00",
    "on_front_page": false,
@@ -23373,7 +22775,7 @@
    "comments_done": true,
    "comments_at": "2026-12-26T11:05:19+00:00",
    "comment_tries": 1,
-   "score": 55,
+   "score": 56,
    "comments_count": 21,
    "last_seen": "2026-12-26T05:05:01+00:00",
    "on_front_page": false,
@@ -23420,7 +22822,7 @@
    "comments_at": "2026-12-26T11:05:19+00:00",
    "comment_tries": 1,
    "score": 110,
-   "comments_count": 98,
+   "comments_count": 100,
    "last_seen": "2026-12-26T05:05:01+00:00",
    "on_front_page": false,
    "rank": null
@@ -23465,8 +22867,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T15:05:22+00:00",
    "comment_tries": 1,
-   "score": 59,
-   "comments_count": 59,
+   "score": 62,
+   "comments_count": 60,
    "last_seen": "2026-12-26T07:05:02+00:00",
    "on_front_page": false,
    "rank": null
@@ -23512,7 +22914,7 @@
    "comments_at": "2026-12-26T15:05:22+00:00",
    "comment_tries": 1,
    "score": 78,
-   "comments_count": 57,
+   "comments_count": 58,
    "last_seen": "2026-12-26T07:05:02+00:00",
    "on_front_page": false,
    "rank": null
@@ -23557,8 +22959,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T15:05:22+00:00",
    "comment_tries": 1,
-   "score": 152,
-   "comments_count": 88,
+   "score": 157,
+   "comments_count": 93,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -23603,11 +23005,11 @@
    "comments_done": true,
    "comments_at": "2026-12-26T15:05:22+00:00",
    "comment_tries": 1,
-   "score": 135,
-   "comments_count": 158,
-   "last_seen": "2026-12-26T15:05:00+00:00",
-   "on_front_page": false,
-   "rank": null
+   "score": 147,
+   "comments_count": 170,
+   "last_seen": "2026-12-26T21:05:13+00:00",
+   "on_front_page": true,
+   "rank": 19
   },
   "51058093": {
    "id": 51058093,
@@ -23649,8 +23051,8 @@
    "comments_done": true,
    "comments_at": "2026-12-26T15:05:22+00:00",
    "comment_tries": 1,
-   "score": 82,
-   "comments_count": 30,
+   "score": 85,
+   "comments_count": 31,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -23725,11 +23127,11 @@
    "comments_done": true,
    "comments_at": "2026-12-26T18:51:10+00:00",
    "comment_tries": 1,
-   "score": 189,
-   "comments_count": 51,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 202,
+   "comments_count": 62,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 17
+   "rank": 21
   },
   "51059804": {
    "id": 51059804,
@@ -23751,15 +23153,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 77,
-   "comments_count": 109,
-   "last_seen": "2026-12-26T12:57:49+00:00",
-   "on_front_page": false,
-   "rank": null
+   "comments": [
+    {
+     "by": "hardlianotion",
+     "url": "https://news.ycombinator.com/item?id=51060977",
+     "summary_zh": "英國警方的案件偵破率大幅下降，讓人們能理解這種攝影機與資料庫在表面上的吸引力，但代價高昂且加深了社會的不信任感。"
+    },
+    {
+     "by": "Kuyawa",
+     "url": "https://news.ycombinator.com/item?id=51061260",
+     "summary_zh": "花費大量資金在監控系統上，未來威脅人類安全的恐將不再是恐怖份子，而是外貌千篇一律的機器。"
+    },
+    {
+     "by": "snowpid",
+     "url": "https://news.ycombinator.com/item?id=51060245",
+     "summary_zh": "過去德國新聞在二十年前就曾大幅報導英國的街頭攝影機，令人好奇英國民眾現在是否依然沒有任何反抗行動？"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 86,
+   "comments_count": 121,
+   "last_seen": "2026-12-26T21:05:13+00:00",
+   "on_front_page": true,
+   "rank": 25
   },
   "51058956": {
    "id": 51058956,
@@ -23781,12 +23199,28 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 71,
-   "comments_count": 20,
+   "comments": [
+    {
+     "by": "loeg",
+     "url": "https://news.ycombinator.com/item?id=51064177",
+     "summary_zh": "雖然無關，但曾遇過 Glibc 的 `memcpy` 函式因為內部組語錯誤地進行 RMW 操作而非測試，導致在百核心伺服器上的擴展性極差。"
+    },
+    {
+     "by": "jwilk",
+     "url": "https://news.ycombinator.com/item?id=51061467",
+     "summary_zh": "即使是正確四捨五入的立體根號函式，`x < y` 也不見得能推導出對應的函式值大小關係，例如特定的小數輸入就無法滿足。"
+    },
+    {
+     "by": "_ZeD_",
+     "url": "https://news.ycombinator.com/item?id=51060660",
+     "summary_zh": "至少還有工程師喜歡 GNU Info 格式，認為其手冊內容相當實用。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 78,
+   "comments_count": 23,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -23811,15 +23245,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 237,
-   "comments_count": 117,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "comments": [
+    {
+     "by": "z3z1ma",
+     "url": "https://news.ycombinator.com/item?id=51061666",
+     "summary_zh": "在大型語言模型的輔助下，Nix 的語法與學習曲線已不再是主要障礙，透過簡單的宣告式 DSL 搭配代理程式就能在短時間內建立模組。"
+    },
+    {
+     "by": "dinkleberg",
+     "url": "https://news.ycombinator.com/item?id=51061099",
+     "summary_zh": "這個概念相當不錯，但目前似乎缺乏條件邏輯，在管理多台裝置時會遇到困難。"
+    },
+    {
+     "by": "alexghr",
+     "url": "https://news.ycombinator.com/item?id=51060962",
+     "summary_zh": "最喜歡 Nix 的地方在於能用單一設定語言完整管理工作站，讓人好奇這套替代方案在與作業系統底層的整合深度上表現如何。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 279,
+   "comments_count": 139,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 8
+   "rank": 10
   },
   "51060623": {
    "id": 51060623,
@@ -23841,12 +23291,28 @@
    "retranslate": false,
    "content_missing": true,
    "content_retries": 1,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 285,
-   "comments_count": 291,
+   "comments": [
+    {
+     "by": "Grombobulous",
+     "url": "https://news.ycombinator.com/item?id=51061562",
+     "summary_zh": "喬治亞州針對土地徵收設有額外保護，屋主有權取得搬遷補償費，建議應優先爭取提高房產估價而非直接對抗徵收程序。"
+    },
+    {
+     "by": "willvarfar",
+     "url": "https://news.ycombinator.com/item?id=51061094",
+     "summary_zh": "這類資料中心案究竟如何符合土地徵收條件？畢竟通常不是公共專案，且經濟利益在當地不能作為徵收理由。"
+    },
+    {
+     "by": "rsanek",
+     "url": "https://news.ycombinator.com/item?id=51062309",
+     "summary_zh": "這篇文章其實是為了擴建輸電線路而非單純為了資料中心，該線路未來會支援多種用途，不能過度簡化解讀。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 294,
+   "comments_count": 322,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -23871,15 +23337,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 115,
-   "comments_count": 114,
+   "comments": [
+    {
+     "by": "badlibrarian",
+     "url": "https://news.ycombinator.com/item?id=51061359",
+     "summary_zh": "美國電信網路在國家級層面上其實已經全面遭到滲透，例如 AT&T 的無線客戶通話與簡訊紀錄皆曾外洩。"
+    },
+    {
+     "by": "0971230612310",
+     "url": "https://news.ycombinator.com/item?id=51064234",
+     "summary_zh": "間諜軟體業者多年來早已透過利用 SS7 與 Diameter 協定的漏洞來追蹤目標，只需透過電信業者漫遊介面就能輕易取得即時位置等後設資料。"
+    },
+    {
+     "by": "myself248",
+     "url": "https://news.ycombinator.com/item?id=51061543",
+     "summary_zh": "知名駭客組織 Salt Typhoon 早就對全球電信網路發動了深層且長期的攻擊。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 142,
+   "comments_count": 130,
    "last_seen": "2026-12-26T18:50:55+00:00",
-   "on_front_page": true,
-   "rank": 30
+   "on_front_page": false,
+   "rank": null
   },
   "51060935": {
    "id": 51060935,
@@ -23901,12 +23383,28 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 76,
-   "comments_count": 51,
+   "comments": [
+    {
+     "by": "ChoosesBarbecue",
+     "url": "https://news.ycombinator.com/item?id=51061630",
+     "summary_zh": "遊戲內的使用者生成內容與下載機制未來將成為巨大的攻擊向量，在大型語言模型普及後情況恐怕更難掌控。"
+    },
+    {
+     "by": "jareklupinski",
+     "url": "https://news.ycombinator.com/item?id=51061095",
+     "summary_zh": "在經歷過模組安全事件後，已經將所有遊戲轉移到獨立的電腦與網路環境執行。"
+    },
+    {
+     "by": "hdjY28",
+     "url": "https://news.ycombinator.com/item?id=51061036",
+     "summary_zh": "有安全研究員記錄了惡意軟體偽裝成地圖圖片上傳至《星海爭霸 2》的事件經過。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 80,
+   "comments_count": 56,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -23931,12 +23429,28 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
+   "comments": [
+    {
+     "by": "CarlitosHighway",
+     "url": "https://news.ycombinator.com/item?id=51061421",
+     "summary_zh": "這雖然很有趣，但在沒有直接證據前不應當作已經證實的事實。"
+    },
+    {
+     "by": "Rebelgecko",
+     "url": "https://news.ycombinator.com/item?id=51061538",
+     "summary_zh": "文章嚴重依賴人工智慧輔助，令人質疑其關於飛彈遙測數據與航電系統暫存器的詳細來源是真實資料還是大型語言模型的幻覺產物。"
+    },
+    {
+     "by": "jakeke",
+     "url": "https://news.ycombinator.com/item?id=51061862",
+     "summary_zh": "飛彈飛行路徑鄰近芬蘭的大型彈藥庫，俄羅斯蓄意試探反應的可能性不低，位元反轉的解釋反而不太合理。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
    "score": 33,
-   "comments_count": 22,
+   "comments_count": 23,
    "last_seen": "2026-12-26T15:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -23961,12 +23475,28 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 30,
-   "comments_count": 58,
+   "comments": [
+    {
+     "by": "physhster",
+     "url": "https://news.ycombinator.com/item?id=51061285",
+     "summary_zh": "電影配音會大幅降低國民學習外語的能力，例如法國和德國的英語水準就明顯不如不採用配音的國家。"
+    },
+    {
+     "by": "dragontamer",
+     "url": "https://news.ycombinator.com/item?id=51061451",
+     "summary_zh": "過去的經典動畫配音雖然品質參差不齊，但也曾創造獨特的文化，且部分德語配音確實投入了相當驚人的製作水準。"
+    },
+    {
+     "by": "cladopa",
+     "url": "https://news.ycombinator.com/item?id=51061672",
+     "summary_zh": "過去在德語區工作時曾嘗試透過德國 DVD 的字幕來學習語言，但因字幕與語音內容不符而失敗，現在則改用 Whisper 來協助語言學習。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 31,
+   "comments_count": 62,
    "last_seen": "2026-12-26T15:05:00+00:00",
    "on_front_page": false,
    "rank": null
@@ -23991,15 +23521,31 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 123,
-   "comments_count": 66,
+   "comments": [
+    {
+     "by": "ilyush",
+     "url": "https://news.ycombinator.com/item?id=51062973",
+     "summary_zh": "買了 CD 播放器給六歲小孩，讓他去圖書館借有聲書和音樂，藉此避開 Spotify 上的不良內容並享受高品質的內容。"
+    },
+    {
+     "by": "Legend2440",
+     "url": "https://news.ycombinator.com/item?id=51064344",
+     "summary_zh": "標題具有誤導性，實際上是英國的二手商店連鎖店二手 CD 與 DVD 銷售量成長 47%，而非 Maxell，Maxell 只是回覆了一則相關推文。"
+    },
+    {
+     "by": "NitpickLawyer",
+     "url": "https://news.ycombinator.com/item?id=51062047",
+     "summary_zh": "多年來藍光（Blu-ray）等光碟尺寸的單次寫入媒介始終沒有突破容量限制，實驗室技術難以商業化，在現今更需要平價且離線的備份方案時顯得相當可惜。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 145,
+   "comments_count": 89,
    "last_seen": "2026-12-26T18:50:55+00:00",
-   "on_front_page": true,
-   "rank": 28
+   "on_front_page": false,
+   "rank": null
   },
   "51060211": {
    "id": 51060211,
@@ -24021,12 +23567,28 @@
    "retranslate": false,
    "content_missing": false,
    "content_retries": 0,
-   "comments": null,
-   "comments_done": false,
-   "comments_at": null,
-   "comment_tries": 0,
-   "score": 81,
-   "comments_count": 44,
+   "comments": [
+    {
+     "by": "thenub",
+     "url": "https://news.ycombinator.com/item?id=51066312",
+     "summary_zh": "使用 GrapheneOS 整體體驗很棒，但也存在一些粗糙之處，例如非擁有者設定檔常無法接收 MMS 或需清除快取才能收到 SMS，且完全去除 Google 會導致 Discord、Snapchat 等應用的推播通知延遲或失效。"
+    },
+    {
+     "by": "zerof1l",
+     "url": "https://news.ycombinator.com/item?id=51062565",
+     "summary_zh": "文章將 Google 地圖列為損失令人不解，因為該系統依然能正常使用 Google 地圖，且 Pixel 手機搭配 GrapheneOS 非常穩定、安全且無臃腫軟體，但備份機制仍無法完整備份所有應用程式。"
+    },
+    {
+     "by": "drunner",
+     "url": "https://news.ycombinator.com/item?id=51061001",
+     "summary_zh": "Strava 與 Google 地圖等應用的確會帶來使用上的損失，透過替代方案手動上傳軌跡或使用瀏覽器分頁雖然可行，但依然非常不便且不完整。"
+    }
+   ],
+   "comments_done": true,
+   "comments_at": "2026-12-26T21:05:19+00:00",
+   "comment_tries": 1,
+   "score": 86,
+   "comments_count": 49,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -24055,15 +23617,15 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 313,
-   "comments_count": 123,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 535,
+   "comments_count": 214,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
    "rank": 1
   },
   "51061881": {
    "id": 51061881,
-   "title": "Everyone is building something and no one is using anything",
+   "title": "Tell HN: Everyone is building something and no one is using anything",
    "url": "https://news.ycombinator.com/item?id=51061881",
    "domain": "news.ycombinator.com",
    "hn_url": "https://news.ycombinator.com/item?id=51061881",
@@ -24072,10 +23634,10 @@
    "posted_at": "2026-12-26T15:10:46+00:00",
    "first_seen": "2026-12-26T17:05:05+00:00",
    "removed": false,
-   "title_zh": "每個人都在打造東西，卻沒有人在使用任何東西",
-   "summary_zh": "目前軟體界正面臨嚴重的供需失調問題，每天都有成千上萬個精彩專案推出，但幾乎沒有人真正去安裝與使用。開發者們全都花時間在為自己建立專案，導致程式碼嚴重過剩卻缺乏方向。",
-   "summary_en": "The software industry is currently facing a severe supply and demand imbalance, with thousands of amazing projects launched every day, but almost no one actually installing or using them. Developers are spending all their time building their own projects, leading to an overwhelming surplus of code lacking direction.",
-   "translated_at": "2026-12-26T17:05:12+00:00",
+   "title_zh": "向 Hacker News 提問：每個人都在開發產品，卻沒有人使用任何東西",
+   "summary_zh": "當前軟體產業正面臨嚴重的供需失衡問題，成千上萬的專案被開發出來，但大家都在忙著建立自己的東西而沒有人真正去使用。程式碼需要更好的方向指引，否則整個社群將會被淹沒在過剩的專案之中。",
+   "summary_en": "The software industry is currently facing a severe supply and demand imbalance, with thousands of projects being released while everyone is busy building their own things and no one is actually using them. Code needs better direction, or the entire community will drown in an excess of projects.",
+   "translated_at": "2026-12-26T21:05:18+00:00",
    "model": "gemini-3.5-flash-lite",
    "translate_tries": 1,
    "retranslate": false,
@@ -24085,11 +23647,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 600,
-   "comments_count": 425,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 927,
+   "comments_count": 682,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 2
+   "rank": 4
   },
   "51062716": {
    "id": 51062716,
@@ -24115,11 +23677,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 71,
-   "comments_count": 20,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 100,
+   "comments_count": 36,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 5
+   "rank": 27
   },
   "51061402": {
    "id": 51061402,
@@ -24145,11 +23707,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 79,
-   "comments_count": 44,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 95,
+   "comments_count": 61,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 10
+   "rank": 15
   },
   "51062162": {
    "id": 51062162,
@@ -24170,16 +23732,16 @@
    "translate_tries": 1,
    "retranslate": false,
    "content_missing": true,
-   "content_retries": 0,
+   "content_retries": 1,
    "comments": null,
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 315,
-   "comments_count": 118,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 400,
+   "comments_count": 189,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 15
+   "rank": 23
   },
   "51062125": {
    "id": 51062125,
@@ -24205,11 +23767,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 160,
-   "comments_count": 101,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 190,
+   "comments_count": 116,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 19
+   "rank": 30
   },
   "51062008": {
    "id": 51062008,
@@ -24235,8 +23797,8 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 215,
-   "comments_count": 108,
+   "score": 234,
+   "comments_count": 132,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -24265,8 +23827,8 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 17,
-   "comments_count": 15,
+   "score": 25,
+   "comments_count": 17,
    "last_seen": "2026-12-26T17:05:05+00:00",
    "on_front_page": false,
    "rank": null
@@ -24290,16 +23852,16 @@
    "translate_tries": 1,
    "retranslate": false,
    "content_missing": true,
-   "content_retries": 0,
+   "content_retries": 1,
    "comments": null,
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 53,
-   "comments_count": 1,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 164,
+   "comments_count": 25,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 3
+   "rank": 2
   },
   "51063954": {
    "id": 51063954,
@@ -24325,11 +23887,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 36,
-   "comments_count": 1,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 94,
+   "comments_count": 25,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 4
+   "rank": 5
   },
   "51063915": {
    "id": 51063915,
@@ -24355,11 +23917,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 19,
-   "comments_count": 0,
+   "score": 60,
+   "comments_count": 13,
    "last_seen": "2026-12-26T18:50:55+00:00",
-   "on_front_page": true,
-   "rank": 6
+   "on_front_page": false,
+   "rank": null
   },
   "51057952": {
    "id": 51057952,
@@ -24385,11 +23947,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 38,
-   "comments_count": 0,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 105,
+   "comments_count": 15,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 7
+   "rank": 6
   },
   "51061657": {
    "id": 51061657,
@@ -24410,16 +23972,16 @@
    "translate_tries": 1,
    "retranslate": false,
    "content_missing": true,
-   "content_retries": 0,
+   "content_retries": 1,
    "comments": null,
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 79,
-   "comments_count": 84,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 152,
+   "comments_count": 185,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 9
+   "rank": 8
   },
   "51058779": {
    "id": 51058779,
@@ -24445,11 +24007,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 17,
-   "comments_count": 3,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 51,
+   "comments_count": 8,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 11
+   "rank": 14
   },
   "51053815": {
    "id": 51053815,
@@ -24475,11 +24037,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 46,
-   "comments_count": 23,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 117,
+   "comments_count": 54,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 12
+   "rank": 9
   },
   "51053076": {
    "id": 51053076,
@@ -24505,11 +24067,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 28,
-   "comments_count": 6,
+   "score": 59,
+   "comments_count": 21,
    "last_seen": "2026-12-26T18:50:55+00:00",
-   "on_front_page": true,
-   "rank": 13
+   "on_front_page": false,
+   "rank": null
   },
   "51054650": {
    "id": 51054650,
@@ -24535,11 +24097,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 17,
-   "comments_count": 3,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 43,
+   "comments_count": 5,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 14
+   "rank": 12
   },
   "51052870": {
    "id": 51052870,
@@ -24565,9 +24127,9 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 24,
-   "comments_count": 2,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 59,
+   "comments_count": 18,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
    "rank": 16
   },
@@ -24595,11 +24157,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 22,
-   "comments_count": 7,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 46,
+   "comments_count": 20,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 21
+   "rank": 22
   },
   "51063238": {
    "id": 51063238,
@@ -24625,11 +24187,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 111,
-   "comments_count": 110,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 188,
+   "comments_count": 192,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 22
+   "rank": 29
   },
   "51052680": {
    "id": 51052680,
@@ -24655,15 +24217,15 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 17,
-   "comments_count": 1,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 64,
+   "comments_count": 12,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 23
+   "rank": 11
   },
   "51063812": {
    "id": 51063812,
-   "title": "Ask HN: How are you hoping build a business in the AI era?",
+   "title": "Ask HN: How are you hoping to build a business in the AI era?",
    "url": "https://news.ycombinator.com/item?id=51063812",
    "domain": "news.ycombinator.com",
    "hn_url": "https://news.ycombinator.com/item?id=51063812",
@@ -24672,10 +24234,10 @@
    "posted_at": "2026-12-26T17:23:59+00:00",
    "first_seen": "2026-12-26T18:50:55+00:00",
    "removed": false,
-   "title_zh": "社群問答：你希望如何在人工智慧時代建立一門生意？",
-   "summary_zh": "面對網路社群上充斥著人工智慧時代泡沫與無人使用產品的討論，作者發起討論尋求獨立開發者的解決之道。（無法取得原文內容，僅依標題判斷）",
-   "summary_en": "Faced with discussions across online communities about AI bubbles and products nobody uses, the author starts a discussion to seek solutions for solo developers. (Content unavailable, judged by title only)",
-   "translated_at": "2026-12-26T18:51:08+00:00",
+   "title_zh": "向 Hacker News 提問：你希望如何在人工智慧時代建立事業？",
+   "summary_zh": "面對人工智慧時代的來臨與市場上大量無人使用的專案，獨立開發者開始思考該如何在這樣的環境中尋找生存與創業的出路。這篇文章探討了個人開發者在當前技術浪潮下的解決方案與商業機會。",
+   "summary_en": "Facing the arrival of the artificial intelligence era and the market's abundance of unused projects, indie hackers are starting to think about how to find survival and entrepreneurial paths in such an environment. This article explores solutions and business opportunities for solo developers under the current technological wave.",
+   "translated_at": "2026-12-26T21:05:18+00:00",
    "model": "gemini-3.5-flash-lite",
    "translate_tries": 1,
    "retranslate": false,
@@ -24685,11 +24247,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 21,
-   "comments_count": 13,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 109,
+   "comments_count": 113,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 25
+   "rank": 18
   },
   "51063507": {
    "id": 51063507,
@@ -24715,11 +24277,11 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 11,
-   "comments_count": 5,
+   "score": 17,
+   "comments_count": 10,
    "last_seen": "2026-12-26T18:50:55+00:00",
-   "on_front_page": true,
-   "rank": 27
+   "on_front_page": false,
+   "rank": null
   },
   "51059688": {
    "id": 51059688,
@@ -24745,11 +24307,101 @@
    "comments_done": false,
    "comments_at": null,
    "comment_tries": 0,
-   "score": 11,
-   "comments_count": 1,
-   "last_seen": "2026-12-26T18:50:55+00:00",
+   "score": 53,
+   "comments_count": 2,
+   "last_seen": "2026-12-26T21:05:13+00:00",
    "on_front_page": true,
-   "rank": 29
+   "rank": 13
+  },
+  "51066416": {
+   "id": 51066416,
+   "title": "UK Pirate Radio – the archive of British pirate radio stations",
+   "url": "https://ukpirateradio.co.uk/",
+   "domain": "ukpirateradio.co.uk",
+   "hn_url": "https://news.ycombinator.com/item?id=51066416",
+   "is_hn_post": false,
+   "by": "rdmuser",
+   "posted_at": "2026-12-26T20:44:20+00:00",
+   "first_seen": "2026-12-26T21:05:13+00:00",
+   "removed": false,
+   "title_zh": "英國海盜電台：英國海盜廣播電台的歷史檔案庫",
+   "summary_zh": "這個網站保存了英國海盜廣播電台的歷史資料，涵蓋海上電台到高樓大廈中的發射站。使用者可以透過錄音帶檔案、討論區與歷史指南，重新探索各個年代的地下音樂文化。",
+   "summary_en": "This website preserves historical data of British pirate radio stations, covering setups from offshore ships to urban tower blocks. Users can rediscover underground music culture across various eras through cassette tape archives, forums, and historical guides.",
+   "translated_at": "2026-12-26T21:05:18+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 12,
+   "comments_count": 0,
+   "last_seen": "2026-12-26T21:05:13+00:00",
+   "on_front_page": true,
+   "rank": 3
+  },
+  "51032454": {
+   "id": 51032454,
+   "title": "We Built the Saturn V",
+   "url": "https://www.smithsonianmag.com/air-space-magazine/we-built-saturn-v-180964759/",
+   "domain": "smithsonianmag.com",
+   "hn_url": "https://news.ycombinator.com/item?id=51032454",
+   "is_hn_post": false,
+   "by": "johnnyballgame",
+   "posted_at": "2026-12-24T02:53:05+00:00",
+   "first_seen": "2026-12-26T21:05:13+00:00",
+   "removed": false,
+   "title_zh": "我們打造了土星五號",
+   "summary_zh": "土星五號（Saturn V）作為史上最強大的火箭，承載了美國登月的偉大歷史任務。透過參與者的口述歷史，回顧了這項規模龐大且挑戰極限的工程計畫背後的艱辛與成就。",
+   "summary_en": "The Saturn V rocket, as the most powerful ever built, carried out the historic mission of landing Americans on the moon. Through oral histories of participants, it looks back at the hardships and achievements behind this massive, limit-challenging engineering project.",
+   "translated_at": "2026-12-26T21:05:18+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 48,
+   "comments_count": 16,
+   "last_seen": "2026-12-26T21:05:13+00:00",
+   "on_front_page": true,
+   "rank": 7
+  },
+  "51028505": {
+   "id": 51028505,
+   "title": "Lost in the Labyrinth: A Collector's Guide to Ergodic Literature",
+   "url": "https://beautifulbooks.info/ergodic-literature-guide/",
+   "domain": "beautifulbooks.info",
+   "hn_url": "https://news.ycombinator.com/item?id=51028505",
+   "is_hn_post": false,
+   "by": "rdmuser",
+   "posted_at": "2026-12-23T20:31:40+00:00",
+   "first_seen": "2026-12-26T21:05:13+00:00",
+   "removed": false,
+   "title_zh": "迷失於迷宮：產學交織文學收藏指南",
+   "summary_zh": "產學交織文學（Ergodic literature）需要讀者付出非trivial的實體與結構性努力來閱讀，例如翻閱頁面、解謎或處理特殊物件。這篇指南介紹了這類實驗性與互動性極強的獨特書籍，並為收藏家提供詳細的探索建議。",
+   "summary_en": "Ergodic literature requires readers to put in non-trivial physical and structural effort to read, such as flipping pages, solving puzzles, or handling special artifacts. This guide introduces these highly experimental and interactive unique books, providing detailed exploration advice for collectors.",
+   "translated_at": "2026-12-26T21:05:18+00:00",
+   "model": "gemini-3.5-flash-lite",
+   "translate_tries": 1,
+   "retranslate": false,
+   "content_missing": false,
+   "content_retries": 0,
+   "comments": null,
+   "comments_done": false,
+   "comments_at": null,
+   "comment_tries": 0,
+   "score": 10,
+   "comments_count": 2,
+   "last_seen": "2026-12-26T21:05:13+00:00",
+   "on_front_page": true,
+   "rank": 20
   }
  },
  "translate_fail_streak": 0
